@@ -14,7 +14,7 @@ By the way: our channel is #limnoria at Freenode.
 
 ### Why creating Limnoria?
 
-Unifortunatly, Supybot is a bit inactive, so I (ProgVal) forked it to have an active repository. I would be please if you want to contribute to this projet.
+Unfortunately, Supybot is a bit inactive, so I (ProgVal) forked it to have an active repository. I would be please if you want to contribute to this project.
 
 ### Project's history
 

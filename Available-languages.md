@@ -1,6 +1,6 @@
 # Explanation the translation states items
 
-* **Translator:** The guy who translator
+* **Translator:** The guy who translates
 * **Committer:** The guy who get the translation from the translator and push it to the repository
 * **Translations state:** In what state is the translation? real-time / active / translation in progress / inactive / abandonned
 * **Priority:** According to the user community in that language. But all translations are important.

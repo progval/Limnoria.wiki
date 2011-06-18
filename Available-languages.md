@@ -1,3 +1,5 @@
+# Available languages in Limnoria
+
 # Explanation the translation states items
 
 * **Translator:** The guy who translates

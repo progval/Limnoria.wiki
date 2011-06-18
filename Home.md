@@ -44,3 +44,18 @@ You can send me tarballs, but I do not like this, because I may have done some u
 ### Contributing to the wiki
 
 For the moment, the only rule is: Do not create a page about something that is not specific to Limnoria. [Gribble's resources](http://sourceforge.net/apps/mediawiki/gribble/index.php?title=Supybot_Resources) are made for that.
+
+## Summary
+
+* Wiki-related
+ * [[Home]]
+* Translation-related
+ * [[Available languages]]
+* Code related
+ * [[The i18n module]]
+* IRC channel related
+ * [[Rules of IRC channel]]
+ * [[Permissions in the IRC channel]]
+ * [[Canonical Limnoria doc]]
+Miscellaneous 
+ * [[PluginDownloader]]

@@ -16,11 +16,13 @@ Voiced people are contributors to the project, and the only opped user is Limnor
 ### Chatting
 
 The most common rules must be followed in the channel:
+
 * No flood
 * No spam
 * No copyright-violating links or help
 
 Other rules:
+
 * Off topic is mostly tolerated
 * Please do not abuse of Limnoria. Query it or use #limnoria-bots
 

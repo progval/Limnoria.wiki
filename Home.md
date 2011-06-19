@@ -55,7 +55,6 @@ For the moment, the only rule is: Do not create a page about something that is n
  * [[The i18n module]]
 * IRC channel related
  * [[Rules of IRC channel]]
- * [[Permissions in the IRC channel]]
  * [[Canonical Limnoria doc]]
 * Miscellaneous 
  * [[PluginDownloader]]

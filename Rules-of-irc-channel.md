@@ -25,6 +25,7 @@ Other rules:
 
 * Off topic is mostly tolerated
 * Please do not abuse of Limnoria. Query it or use #limnoria-bots
+* Please don't speak French. French chat is at #supybot-fr
 
 ### Bots
 

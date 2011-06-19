@@ -9,7 +9,7 @@ We have two channel: #limnoria and #limnoria-bots, both are hosted at Freenode.
 
 ### Operators
 
-Voiced people are contributors to the project, and the only opped user is Limnoria the bot.
+Voiced people are contributors to the project, and the only opped user is Limnoria the bot. By the way, its prefix character is @.
 
 ## Rules
 

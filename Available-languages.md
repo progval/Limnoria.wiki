@@ -18,7 +18,7 @@
 * **Committer:** ProgVal
 * **Translations state:** translation in progress
 * **Priority:** medium
-* **We are looking for:** another translator would be cool, but not requiered
+* **We are looking for:** another translator would be cool, but not required
 * **Plugins:** 20%
 * **Core:** 0%
 
@@ -47,7 +47,7 @@
 * **Committer:** ProgVal
 * **Translations state:** translation in progress
 * **Priority:** medium
-* **We are looking for:** another translator would be cool, but not requiered
+* **We are looking for:** another translator would be cool, but not required
 * **Plugins:** 30%
 * **Core:** 0%
 

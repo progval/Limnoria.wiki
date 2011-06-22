@@ -1,4 +1,3 @@
-
 LGC stands for "Limnoria Git Content".
 
 Modifications made to Limnoria code.
@@ -30,6 +29,7 @@ As Gribble has been merged into Limnoria, you may also look at [http://sourcefor
 * [Fix detection of .42 domains](https://github.com/ProgVal/Limnoria/commit/4649188b9632bdfeb6c24446104eab3ed9070631)
 * [Add another solution in error message about TypeErrors raised in plugins' __init__()](https://github.com/ProgVal/Limnoria/commit/65d737873b63edc17086ca69669440b3d7b4c5f7)
 * [The default ident is now "limnoria" and no more "supybot"](https://github.com/ProgVal/Limnoria/commit/3e76a72e7c581ad3ec37cd8be31340c2cde958b9)
+* [Don't tell owner to contact an admin.](https://github.com/ProgVal/Limnoria/commit/693ba6aba08a0a06018adc2e6a50b363deaee7f6)
 
 # Other modifications
 

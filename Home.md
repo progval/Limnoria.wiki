@@ -51,8 +51,9 @@ For the moment, the only rule is: Do not create a page about something that is n
  * [[Home]]
 * Translation-related
  * [[Available languages]]
-* Code related
+* Code and plugins related
  * [[The i18n module]]
+ * [[LGC]] : Limnoria Git Content
 * IRC channel related
  * [[Rules of IRC channel]]
  * [[Canonical Limnoria doc]]

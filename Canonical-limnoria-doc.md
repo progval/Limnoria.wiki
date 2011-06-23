@@ -3,6 +3,7 @@
 Limnoria has some kind of factoids, specifically designed for our channel (implemented in plugin LimnoriaChan).
 
 There is two kind of factoids:
+
 * %%name : This is a static factoid, that will answer with an URL.
 * %%name#argument : This is a dynamic factoid, that will answer with an URL that depends on the argument.
 

@@ -20,6 +20,7 @@ As Gribble has been merged into Limnoria, you may also look at [http://sourcefor
 ### Improvements
 * Status & Web: use %S converter
 * [Owner: Being ignored for commands flood is now restricted to non-trusted users (instead of non-owners)](https://github.com/ProgVal/Limnoria/commit/1c07963a90b96ca6e83f30a82071e96e0207e378)
+* [Todo: Add allowThirdpartyReader config variable.](https://github.com/ProgVal/Limnoria/commit/a487451cc74fa11d676e2cedc23f931f031c1c49)
 
 ### Limnoria specifics
 * [Misc: use Limnoria repo to display the latest version](https://github.com/ProgVal/Limnoria/commit/6c1699583b23f13b5a76f67a597505097df14cc3)

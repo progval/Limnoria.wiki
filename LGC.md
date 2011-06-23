@@ -36,6 +36,7 @@ As Gribble has been merged into Limnoria, you may also look at [http://sourcefor
 * _()-ize all strings displayed on IRC (including config)
 * Decorate locale-dependant function with @i18n.internationalizeFunction
 * Created locale/ directory at root
+* [Update the wizard to ask for the language](https://github.com/ProgVal/Limnoria/commit/a234b0e92931004308bc04f2be114474119a7cf5)
 
 ### Improvements
 * [Add %S converter to format()](https://github.com/ProgVal/Limnoria/commit/e556fbde2e1f888ce79b19de30ae7e788ab7d75a)

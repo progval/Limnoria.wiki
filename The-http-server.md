@@ -33,7 +33,7 @@ You may also want to have Apache behind Supybot's HTTP server, if you want to us
                 RewriteRule ^/webstats/(.*)$ /$1
 	</Location>
 </VirtualHost>
-
+```
     
 
 # Using the HTTP server in a plugin (for developpers)

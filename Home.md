@@ -53,6 +53,7 @@ For the moment, the only rule is: Do not create a page about something that is n
  * [[Available languages]]
 * Code and plugins related
  * [[The i18n module]]
+ * [[The HTTP server]]
  * [[LGC]] : Limnoria Git Content
  * [[Install guide]] (forked from Gribble wiki)
 * IRC channel related

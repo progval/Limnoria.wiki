@@ -1,3 +1,5 @@
+# Doc about the Limnora opped at #limnoria at Freenode
+
 # Factoids
 
 Limnoria has some kind of factoids, specifically designed for our channel (implemented in plugin LimnoriaChan).
@@ -27,3 +29,7 @@ Here is the list:
 * `wiki#page`: link to the Limnoria wiki `page`
 * `issue#id`: link to the issue `id` in Limnoria repository
 * `issue-pl#id`: link to the issue `id` in ProgVal/Supybot-plugins repository
+
+# Other commands
+
+You can easily open issues to Limnoria bugtracker: run `@issue <Description of the issue>`.

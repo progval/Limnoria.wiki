@@ -4,6 +4,7 @@ Having a HTTP server in an IRC may be baffling, because it seems to be useless.
 Yes, you are right, it is useless in most of the cases. But it may be cool.
 
 Some plugins (WebStats, Github, and PasteUfr are the only one, as far as I know) have their own embedded HTTP server. Unfortunately, a HTTP need a port, and consumes a few resources (CPU/memory). So, if you want many of these plugins, it becomes embarrassing.
+Last pro for this server: a plugin that use this HTTP server is really tinier, as shown in [this commit](https://github.com/ProgVal/Supybot-plugins/commit/220146ea)
 
 Anyway, if you are on this page, this is probably because you want to use this HTTP server, so I don't need to convince you.
 Before reading further, be sure you have a Limnoria (or any Supybot fork that merged this HTTP server).

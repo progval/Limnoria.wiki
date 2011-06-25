@@ -16,6 +16,7 @@ As Gribble has been merged into Limnoria, you may also look at [http://sourcefor
 * _()-ize all strings displayed on IRC (including config)
 * Decorate all commands with @i18n.internationalizeDocstring
 * Generate messages.pot file, create directory locale/, and put fr.po in it (sometimes, there is also fi.po)
+* Added command @reloadlocale to Owner
 
 ### Improvements
 * Status & Web: use %S converter

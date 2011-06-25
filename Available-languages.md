@@ -19,7 +19,7 @@
 * **Translations state:** translation in progress
 * **Priority:** medium
 * **We are looking for:** another translator would be cool, but not required
-* **Plugins:** 20%
+* **Plugins:** 40%
 * **Core:** 0%
 
 ## French
@@ -48,7 +48,7 @@
 * **Translations state:** translation in progress
 * **Priority:** medium
 * **We are looking for:** another translator would be cool, but not required
-* **Plugins:** 30%
+* **Plugins:** 40%
 * **Core:** 0%
 
 ## Spannish

@@ -1,6 +1,6 @@
 Welcome to the Limnoria wiki!
 
-Unless otherwise noted, everything is under CC-BY license.
+Unless otherwise noted, everything in this wiki is under CC-BY license.
 
 # Some history and useless things
 

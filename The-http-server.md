@@ -46,20 +46,20 @@ We want to get plain text information about Supybot, Gribble, and Limnoria when 
 
 ### Importing the HTTP server
 
-Actually, you don't need to import anything more than the defaults, because the HTTP server is in `supybot.utils.httpserver`, and you probably have this line at the beginning of the `plugin.py`:
+On only have to add this line:
 ```python
-import supybot.utils as utils
+import supybot.httpserver as httpserver.
 ```
 
 ### Creating a callback
 
-If you are familiar with `BaseHTTPServer`, you will recognize the design, except you don't need to subclass BaseHTTPServer, because I've already done it in `supybot.utils.httpserver`.
+If you are familiar with `BaseHTTPServer`, you will recognize the design, except you don't need to subclass BaseHTTPServer, because I've already done it in `supybot.httpserver`.
 
-Now, you have to subclass `utils.httpserver.SupyHTTPServerCallback`. A callback is pretty much like an handler, but this is not an handler, because a callback is called by the handler.
+Now, you have to subclass `httpserver.SupyHTTPServerCallback`. A callback is pretty much like an handler, but this is not an handler, because a callback is called by the handler.
 
 Here is how to do it:
 ```python
-class SupystoryServerCallback(utils.httpserver.SupyHTTPServerCallback):
+class SupystoryServerCallback(httpserver.SupyHTTPServerCallback):
     name = 'WebStats'
 ```
 Now, you have to register the callback, because the HTTP server does not know what subdirectory it should assign to your callback. Do it with adding a `__init__` to your plugin (read Supybot's docs about it, for more informations):
@@ -72,13 +72,13 @@ class Supystory(callbacks.Plugin):
 
         # registering the callback
         callback = SupystoryServerCallback() # create an instance of the callback
-        utils.httpserver.hook('webstats', callback) # register the callback at `/webstats`
+        httpserver.hook('webstats', callback) # register the callback at `/webstats`
 ```
 By the way, don't forget to unhook your callback when unloading your plugin, unless what it will be impossible to reload the plugin! Append this code to the following:
 ```python
     def die(self):
         # unregister the callback
-        utils.httpserver.unhook('supystory') # unregister the callback hooked at /supystory
+        httpserver.unhook('supystory') # unregister the callback hooked at /supystory
 
         # Stuff for Supybot
         self.__parent.die()
@@ -97,7 +97,7 @@ But our plugin does not do anything for the moment. If click the link, you'll ge
 That mean your browser sent a GET request, but you didn't teach your plugin how to handle it. First, we'll change this error message.
 Here is a new code for your callback:
 ```python
-class SupystoryServerCallback(utils.httpserver.SupyHTTPServerCallback):
+class SupystoryServerCallback(httpserver.SupyHTTPServerCallback):
     name = 'Supystory'
     defaultResponse = """
     This plugin handles only GET request, please don't use other requests."""
@@ -112,7 +112,7 @@ You will get the handler and the URI as arguments. The handler is a [BaseHTTPReq
 
 Here is the code of the callback... pretty much simple, as ever:
 ```python
-class SupystoryServerCallback(utils.httpserver.SupyHTTPServerCallback):
+class SupystoryServerCallback(httpserver.SupyHTTPServerCallback):
     name = 'Supystory'
     defaultResponse = """
     This plugin handles only GET request, please don't use other requests."""

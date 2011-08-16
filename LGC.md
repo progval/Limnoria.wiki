@@ -28,7 +28,6 @@ As Gribble has been merged into Limnoria, you may also look at [this page](http:
 * Added PluginDownloader plugin.
 * [Owner: Being ignored for commands flood is now restricted to non-trusted users (instead of non-owners)](https://github.com/ProgVal/Limnoria/commit/1c07963a90b96ca6e83f30a82071e96e0207e378)
 * [Todo: Add allowThirdpartyReader config variable.](https://github.com/ProgVal/Limnoria/commit/a487451cc74fa11d676e2cedc23f931f031c1c49)
-* [supybot-wizard: Suggest most useful plugins when the user want to add plugins en masse.](https://github.com/ProgVal/Limnoria/commit/03cc4c7ab7dbb576298f8896c603f4a937786059)
 * Time: Add @tztime command
 
 ### Limnoria specifics
@@ -54,10 +53,9 @@ As Gribble has been merged into Limnoria, you may also look at [this page](http:
 * [Add SSL support for Socket driver](https://github.com/ProgVal/Limnoria/commit/96ea659030432e1860f01aafc9dbafc7cd2bba1c)
 * [Add another solution in error message about TypeErrors raised in plugins' __init__()](https://github.com/ProgVal/Limnoria/commit/65d737873b63edc17086ca69669440b3d7b4c5f7)
 * [Don't tell owner to contact an admin.](https://github.com/ProgVal/Limnoria/commit/693ba6aba08a0a06018adc2e6a50b363deaee7f6)
-* Embedded web server (required by some plugins).
 
 ### Major features
-* HTTP server
+* Embedded web server (required by some plugins).
 
 ### Limnoria specifics
 * [The default ident is now "limnoria" and no more "supybot"](https://github.com/ProgVal/Limnoria/commit/3e76a72e7c581ad3ec37cd8be31340c2cde958b9)
@@ -66,3 +64,4 @@ As Gribble has been merged into Limnoria, you may also look at [this page](http:
 
 * Updated setup.py
 * [Ignore vim temporary files](https://github.com/ProgVal/Limnoria/commit/a1f093defcdbbdddf04c4e3203568dcd022b8d39)
+* [supybot-wizard: Suggest most useful plugins when the user want to add plugins en masse.](https://github.com/ProgVal/Limnoria/commit/03cc4c7ab7dbb576298f8896c603f4a937786059)

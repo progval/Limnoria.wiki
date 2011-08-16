@@ -6,11 +6,16 @@ As Gribble has been merged into Limnoria, you may also look at [this page](http:
 
 # Plugins modifications
 
+* Many typo fixes.
+* Improved READMEs
+
 ### Bug fixes
 * [Fix @String decode utf8 issue](https://github.com/ProgVal/Limnoria/commit/1cceeb7ad1ebb5668a269a75f8b38561314c3c66)
 * [Fix in Seen plugin : AssertionError: 'Someone was last seen in #test 0 seconds ago: *** test <test!user@host.domain.tld> has joined #test' does not match 'test has joined'](https://github.com/ProgVal/Limnoria/commit/e4f198ddf7532d575e52b0fda7fb1f6e2f72c2ef)
 * [RSS: fix encoding problem (issue with utf8 feeds)](https://github.com/ProgVal/Limnoria/commit/6e6fd58ea7061b327e8145f1fa4d43fe3c221a3b)
 * [Owner: fix error message when the ImportError comes from the plugin](https://github.com/ProgVal/Limnoria/commit/c6e54fb1b2eaadb8d04bdf2cf44c4c62cbc9f99d)
+* [AutoMode: fix bans](https://github.com/ProgVal/Limnoria/commit/1133b8f5c056405e76e4b8f7a6034d7503e9ce5a)
+* [User: Admins can now see capabilities of other users.](https://github.com/ProgVal/Limnoria/commit/2e0f33f6559d404bab698082954af883d466aa06)
 
 ### Internationalization related
 * _()-ize all strings displayed on IRC (including config)
@@ -20,8 +25,11 @@ As Gribble has been merged into Limnoria, you may also look at [this page](http:
 
 ### Improvements
 * Status & Web: use %S converter
+* Added PluginDownloader plugin.
 * [Owner: Being ignored for commands flood is now restricted to non-trusted users (instead of non-owners)](https://github.com/ProgVal/Limnoria/commit/1c07963a90b96ca6e83f30a82071e96e0207e378)
 * [Todo: Add allowThirdpartyReader config variable.](https://github.com/ProgVal/Limnoria/commit/a487451cc74fa11d676e2cedc23f931f031c1c49)
+* [supybot-wizard: Suggest most useful plugins when the user want to add plugins en masse.](https://github.com/ProgVal/Limnoria/commit/03cc4c7ab7dbb576298f8896c603f4a937786059)
+* Time: Add @tztime command
 
 ### Limnoria specifics
 * [Misc: use Limnoria repo to display the latest version](https://github.com/ProgVal/Limnoria/commit/6c1699583b23f13b5a76f67a597505097df14cc3)
@@ -46,6 +54,7 @@ As Gribble has been merged into Limnoria, you may also look at [this page](http:
 * [Add SSL support for Socket driver](https://github.com/ProgVal/Limnoria/commit/96ea659030432e1860f01aafc9dbafc7cd2bba1c)
 * [Add another solution in error message about TypeErrors raised in plugins' __init__()](https://github.com/ProgVal/Limnoria/commit/65d737873b63edc17086ca69669440b3d7b4c5f7)
 * [Don't tell owner to contact an admin.](https://github.com/ProgVal/Limnoria/commit/693ba6aba08a0a06018adc2e6a50b363deaee7f6)
+* Embedded web server (required by some plugins).
 
 ### Major features
 * HTTP server

@@ -6,7 +6,7 @@
 * **Committer:** The guy who get the translation from the translator and push it to the repository
 * **Translations state:** In what state is the translation? real-time / active / translation in progress / inactive / abandonned
 * **Priority:** According to the user community in that language. But all translations are important.
-* **We are looking for:** The guys we are looking for
+* **We are looking for:** The jobs we are hiring
 * **Plugins:** The percentage of translation made in the plugins (.po file only)
 * **Core:** The percentage of translation made in the core (both .po and .py files)
 
@@ -15,11 +15,11 @@
 ## Finnish
 
 * **Translator:** Mkaysi
-* **Committer:** ProgVal
+* **Committer:** ProgVal (via pull requests)
 * **Translations state:** translation in progress
 * **Priority:** medium
 * **We are looking for:** another translator would be cool, but not required
-* **Plugins:** 40%
+* **Plugins:** 70%
 * **Core:** 0%
 
 ## French
@@ -30,10 +30,11 @@
 * **Priority:** high
 * **Plugins:** 100%
 * **Core:** 100%
+* **Core:** 0%
 
 ## German
 
-* **Translator:** Crendgrim?
+* **Translator:** 
 * **Committer:** ProgVal
 * **Priority:** medium
 * **Translations state:** not started
@@ -44,27 +45,17 @@
 ## Italian
 
 * **Translator:** skizzhg
-* **Committer:** ProgVal
+* **Committer:** ProgVal (via emails)
 * **Translations state:** translation in progress
 * **Priority:** medium
 * **We are looking for:** another translator would be cool, but not required
-* **Plugins:** 40%
-* **Core:** 0%
-
-## Spannish
-
-* **Translator:** 
-* **Committer:** ???
-* **Priority:** high
-* **Translations state:** not started
-* **We are looking for:** translator
-* **Plugins:** 0%
-* **Core:** 0%
+* **Plugins:** 80%
+* **Core:** 100%
 
 ## Other languages
 
 * **Translator:** 
-* **Committer:** ???
+* **Committer:** 
 * **Priority:** low
 * **Translations state:** not started
 * **We are looking for:** translator

@@ -10,10 +10,6 @@ Limnoria is a fork of Supybot, a great full-featured Python IRC bot, with powerf
 
 For help about Supybot-related things, see [Gribble's resources](http://sourceforge.net/apps/mediawiki/gribble/index.php?title=Supybot_Resources)
 
-## About Limnoria
-
-By the way: our channel is #limnoria at Freenode.
-
 ### Why creating Limnoria?
 
 Unfortunately, Supybot is a bit inactive, so I (ProgVal) forked it to have an active repository. I would be please if you want to contribute to this project.
@@ -55,9 +51,7 @@ For the moment, the only rule is: Do not create a page about something that is n
  * [[Available languages]]
 * Code and plugins related
  * [[The i18n module]]
- * [[The HTTP server]]
  * [[LGC]] : Limnoria Git Content
- * [[Install guide]] (forked from Gribble wiki)
 * IRC channel related
  * [[Rules of IRC channel]]
  * [[Canonical Limnoria doc]]

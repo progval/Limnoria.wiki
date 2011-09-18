@@ -55,6 +55,7 @@ As Gribble has been merged into Limnoria, you may also look at [this page](http:
 * [Add SSL support for Socket driver](https://github.com/ProgVal/Limnoria/commit/96ea659030432e1860f01aafc9dbafc7cd2bba1c)
 * [Add another solution in error message about TypeErrors raised in plugins' __init__()](https://github.com/ProgVal/Limnoria/commit/65d737873b63edc17086ca69669440b3d7b4c5f7)
 * [Don't tell owner to contact an admin.](https://github.com/ProgVal/Limnoria/commit/693ba6aba08a0a06018adc2e6a50b363deaee7f6)
+* [SASL support](https://github.com/ProgVal/Limnoria/commit/e9697ffcf98fd1d0e33bc084d132902aec79b140)
 
 ### Major features
 * Embedded web server (required by some plugins).

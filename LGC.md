@@ -16,6 +16,7 @@ As Gribble has been merged into Limnoria, you may also look at [this page](http:
 * [Owner: fix error message when the ImportError comes from the plugin](https://github.com/ProgVal/Limnoria/commit/c6e54fb1b2eaadb8d04bdf2cf44c4c62cbc9f99d)
 * [AutoMode: fix bans](https://github.com/ProgVal/Limnoria/commit/1133b8f5c056405e76e4b8f7a6034d7503e9ce5a)
 * [User: Admins can now see capabilities of other users.](https://github.com/ProgVal/Limnoria/commit/2e0f33f6559d404bab698082954af883d466aa06)
+* [Channel: Really deny access to the nicks list.](https://github.com/ProgVal/Limnoria/commit/22eb14711656ebee18c320cfbacbf202bc7d63fc)
 
 ### Internationalization related
 * _()-ize all strings displayed on IRC (including config)
@@ -29,6 +30,7 @@ As Gribble has been merged into Limnoria, you may also look at [this page](http:
 * [Owner: Being ignored for commands flood is now restricted to non-trusted users (instead of non-owners)](https://github.com/ProgVal/Limnoria/commit/1c07963a90b96ca6e83f30a82071e96e0207e378)
 * [Todo: Add allowThirdpartyReader config variable.](https://github.com/ProgVal/Limnoria/commit/a487451cc74fa11d676e2cedc23f931f031c1c49)
 * Time: Add @tztime command
+* [Misc: Add --unloaded option.](https://github.com/ProgVal/Limnoria/commit/2f6acdf42f0d4b34f49a6259e4e34bd1f6cbc3e1)
 
 ### Limnoria specifics
 * [Misc: use Limnoria repo to display the latest version](https://github.com/ProgVal/Limnoria/commit/6c1699583b23f13b5a76f67a597505097df14cc3)

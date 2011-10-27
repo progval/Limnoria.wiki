@@ -34,13 +34,13 @@
 
 ## German
 
-* **Translator:** 
+* **Translator:** Banton
 * **Committer:** ProgVal
 * **Priority:** medium
-* **Translations state:** not started
-* **We are looking for:** translator
+* **Translations state:** translation in progress
+* **We are looking for:** another translator would be cool, but not required
 * **Plugins:** 0%
-* **Core:** 0%
+* **Core:** 20%
 
 ## Italian
 

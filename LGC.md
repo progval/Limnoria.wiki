@@ -1,6 +1,6 @@
 LGC stands for "Limnoria Git Content".
 
-Modifications made to Limnoria code.
+Modifications made to Limnoria code (this list is not exhaustive). 
 
 As Gribble's features has been merged into Limnoria, you may also look at [this page](http://sourceforge.net/apps/mediawiki/gribble/index.php?title=Gribble_Project_Git_Repository), which lists all modifications made in Gribble (and incorporated into Limnoria).
 
@@ -14,7 +14,7 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * [Fix in Seen plugin : AssertionError: 'Someone was last seen in #test 0 seconds ago: *** test <test!user@host.domain.tld> has joined #test' does not match 'test has joined'](https://github.com/ProgVal/Limnoria/commit/e4f198ddf7532d575e52b0fda7fb1f6e2f72c2ef)
 * [RSS: fix encoding problem (issue with utf8 feeds)](https://github.com/ProgVal/Limnoria/commit/6e6fd58ea7061b327e8145f1fa4d43fe3c221a3b)
 * [Owner: fix error message when the ImportError comes from the plugin](https://github.com/ProgVal/Limnoria/commit/c6e54fb1b2eaadb8d04bdf2cf44c4c62cbc9f99d)
-* [AutoMode: fix bans](https://github.com/ProgVal/Limnoria/commit/1133b8f5c056405e76e4b8f7a6034d7503e9ce5a)
+* [AutoMode: fix bans](https://github.com/ProgVal/Limnoria/commit/1133b8f5c056405e76e4b8f7a6034d7503e9ce5a) => Has been merged.
 * [User: Admins can now see capabilities of other users.](https://github.com/ProgVal/Limnoria/commit/2e0f33f6559d404bab698082954af883d466aa06)
 * [Channel: Really deny access to the nicks list.](https://github.com/ProgVal/Limnoria/commit/22eb14711656ebee18c320cfbacbf202bc7d63fc)
 
@@ -24,13 +24,21 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * Generate messages.pot file, create directory locale/, and put fr.po in it (sometimes, there is also fi.po)
 * Added command @reloadlocale to Owner
 
+### Major features
+
+* Added PluginDownloader plugin.
+* [Network-specific nick](https://github.com/ProgVal/Limnoria/commit/e253fe1543a50133452648f576be25a027a9226f)
+
 ### Improvements
 * Status & Web: use %S converter
-* Added PluginDownloader plugin.
 * [Owner: Being ignored for commands flood is now restricted to non-trusted users (instead of non-owners)](https://github.com/ProgVal/Limnoria/commit/1c07963a90b96ca6e83f30a82071e96e0207e378)
 * [Todo: Add allowThirdpartyReader config variable.](https://github.com/ProgVal/Limnoria/commit/a487451cc74fa11d676e2cedc23f931f031c1c49)
 * Time: Add @tztime command
 * [Misc: Add --unloaded option.](https://github.com/ProgVal/Limnoria/commit/2f6acdf42f0d4b34f49a6259e4e34bd1f6cbc3e1)
+* [Channel: Allow owner to kban ops](https://github.com/ProgVal/Limnoria/commit/c0beda2422a26c0b2ba104e631861dc3e898e631)
+* [Admin: Add @clearq command.](https://github.com/ProgVal/Limnoria/commit/c677077a312382dd872fb7eabab7061a261e20ba)
+* [Misc: Add @completenick command.](https://github.com/ProgVal/Limnoria/commit/f18850e5f8210ebec6e33db1faf1a4162b875120)
+* [Anonymous: Use channel-specific configuration variables.](https://github.com/ProgVal/Limnoria/commit/8add4911f5f6cda1aedd9bc0a5dea9c698bb26d1)
 
 ### Limnoria specifics
 * [Misc: use Limnoria repo to display the latest version](https://github.com/ProgVal/Limnoria/commit/6c1699583b23f13b5a76f67a597505097df14cc3)
@@ -41,6 +49,7 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * [Fix unicode bug](https://github.com/ProgVal/Limnoria/commit/f2a0b60e797311ada840075541b5d7568e839668)
 * [Fix issue with Pypy](https://github.com/ProgVal/Limnoria/commit/a58e2705161cd35d50ce10817d33db25e4c720a7)
 * [Fix detection of .42 domains](https://github.com/ProgVal/Limnoria/commit/4649188b9632bdfeb6c24446104eab3ed9070631)
+* [Make the 'nick' converter honor supybot.protocols.irc.strictRfc.](https://github.com/ProgVal/Limnoria/commit/570e30f1b7cbba865188ef326872693125fda747)
 
 ### Internationalization related
 * [Add %v converter to format()](https://github.com/ProgVal/Limnoria/commit/8be4aaeff1fe8759427f24e80e510487c11f1642)
@@ -49,6 +58,10 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * Created locale/ directory at root
 * [Update the wizard to ask for the language](https://github.com/ProgVal/Limnoria/commit/a234b0e92931004308bc04f2be114474119a7cf5)
 
+### Major features
+* Embedded web server (required by some plugins).
+* SASL support
+
 ### Improvements
 * [Add %S converter to format()](https://github.com/ProgVal/Limnoria/commit/e556fbde2e1f888ce79b19de30ae7e788ab7d75a)
 * [Add the special value <empty> to nItems()](https://github.com/ProgVal/Limnoria/commit/f3a579f3da26f70239a2e3f2675d12c11ecc2ab4)
@@ -56,9 +69,6 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * [Add another solution in error message about TypeErrors raised in plugins' __init__()](https://github.com/ProgVal/Limnoria/commit/65d737873b63edc17086ca69669440b3d7b4c5f7)
 * [Don't tell owner to contact an admin.](https://github.com/ProgVal/Limnoria/commit/693ba6aba08a0a06018adc2e6a50b363deaee7f6)
 * [SASL support](https://github.com/ProgVal/Limnoria/commit/e9697ffcf98fd1d0e33bc084d132902aec79b140)
-
-### Major features
-* Embedded web server (required by some plugins).
 
 ### Limnoria specifics
 * [The default ident is now "limnoria" and no more "supybot"](https://github.com/ProgVal/Limnoria/commit/3e76a72e7c581ad3ec37cd8be31340c2cde958b9)

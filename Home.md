@@ -12,7 +12,7 @@ For help about Supybot-related things, see [Gribble's resources](http://sourcefo
 
 ### Why creating Limnoria?
 
-Unfortunately, Supybot is a bit inactive, so I (ProgVal) forked it to have an active repository. I would be please if you want to contribute to this project.
+Unfortunately, Supybot is a bit inactive, so I (ProgVal) forked it to have an active repository. I would be pleased if you contributed to this project.
 
 ### Project's history
 

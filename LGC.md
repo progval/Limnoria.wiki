@@ -17,6 +17,10 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * [AutoMode: fix bans](https://github.com/ProgVal/Limnoria/commit/1133b8f5c056405e76e4b8f7a6034d7503e9ce5a) => Has been merged.
 * [User: Admins can now see capabilities of other users.](https://github.com/ProgVal/Limnoria/commit/2e0f33f6559d404bab698082954af883d466aa06)
 * [Channel: Really deny access to the nicks list.](https://github.com/ProgVal/Limnoria/commit/22eb14711656ebee18c320cfbacbf202bc7d63fc)
+* [Web: Fix help for supybot.plugins.Web.nonSnarfingRegexp](https://github.com/ProgVal/Limnoria/commit/3a59601d29fe24e37543f4b2ab08d05f20890087)
+* [BadWords: Add support for +h](https://github.com/ProgVal/Limnoria/commit/945b34d5197b93e4a47eae01599fa41ef74cfd14)
+* [Web: Fix unicode issue in title snarfer](https://github.com/ProgVal/Limnoria/commit/3579701d2d0461ea9532201f0cb25937e1728c56)
+* [Math: Prevent users from using factorial() in @calc](https://github.com/ProgVal/Limnoria/commit/695078edeb91e5ff1eec728fedf0e0c27b55c505)
 
 ### Internationalization related
 * _()-ize all strings displayed on IRC (including config)
@@ -39,6 +43,11 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * [Admin: Add @clearq command.](https://github.com/ProgVal/Limnoria/commit/c677077a312382dd872fb7eabab7061a261e20ba)
 * [Misc: Add @completenick command.](https://github.com/ProgVal/Limnoria/commit/f18850e5f8210ebec6e33db1faf1a4162b875120)
 * [Anonymous: Use channel-specific configuration variables.](https://github.com/ProgVal/Limnoria/commit/8add4911f5f6cda1aedd9bc0a5dea9c698bb26d1)
+* [Ctcp: Configurable reply to USERINFO](https://github.com/ProgVal/Limnoria/commit/d8ecc7db5f058368db2775708f6e3cb00a48e737)
+* [Misc: Add @completenick](https://github.com/ProgVal/Limnoria/commit/f18850e5f8210ebec6e33db1faf1a4162b875120)
+* [AutoMode: Add configurable delay](https://github.com/ProgVal/Limnoria/commit/e6032c68bc0e2004f7c0a312216472c87e389747)
+* [Unix: Add commands @sysuptime and @sysuname](https://github.com/ProgVal/Limnoria/commit/7de277d0522f18ef70d1fbfb56250d7825af0d4f)
+* [RSS: Allow feed entries sorting](https://github.com/ProgVal/Limnoria/commit/2486be44647f0d4a1e0cd5ddcb5d4ce17736f51f)
 
 ### Limnoria specifics
 * [Misc: use Limnoria repo to display the latest version](https://github.com/ProgVal/Limnoria/commit/6c1699583b23f13b5a76f67a597505097df14cc3)
@@ -50,6 +59,8 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * [Fix issue with Pypy](https://github.com/ProgVal/Limnoria/commit/a58e2705161cd35d50ce10817d33db25e4c720a7)
 * [Fix detection of .42 domains](https://github.com/ProgVal/Limnoria/commit/4649188b9632bdfeb6c24446104eab3ed9070631)
 * [Make the 'nick' converter honor supybot.protocols.irc.strictRfc.](https://github.com/ProgVal/Limnoria/commit/570e30f1b7cbba865188ef326872693125fda747)
+* [Enforce supybot.protocols.irc.strictRfc in the 'nick' converter](https://github.com/ProgVal/Limnoria/commit/570e30f1b7cbba865188ef326872693125fda747)
+* [Allow short banmasks](https://github.com/ProgVal/Limnoria/commit/18b16d84edc6050f282790c5fdcbd8679eb1dc94)
 
 ### Internationalization related
 * [Add %v converter to format()](https://github.com/ProgVal/Limnoria/commit/8be4aaeff1fe8759427f24e80e510487c11f1642)
@@ -69,6 +80,8 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * [Add another solution in error message about TypeErrors raised in plugins' __init__()](https://github.com/ProgVal/Limnoria/commit/65d737873b63edc17086ca69669440b3d7b4c5f7)
 * [Don't tell owner to contact an admin.](https://github.com/ProgVal/Limnoria/commit/693ba6aba08a0a06018adc2e6a50b363deaee7f6)
 * [SASL support](https://github.com/ProgVal/Limnoria/commit/e9697ffcf98fd1d0e33bc084d132902aec79b140)
+* [Allow logging disabling](https://github.com/ProgVal/Limnoria/commit/a5e8f8ede83073f32156d0a58f0756d728142362)
+* [Add the channel name in called-command logs](https://github.com/ProgVal/Limnoria/commit/590a992651fc1bae1b8d0aba16c37b28b47299b9)
 
 ### Limnoria specifics
 * [The default ident is now "limnoria" and no more "supybot"](https://github.com/ProgVal/Limnoria/commit/3e76a72e7c581ad3ec37cd8be31340c2cde958b9)

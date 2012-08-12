@@ -9,6 +9,10 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * Many typo fixes.
 * Improved READMEs
 
+### Major features
+
+* Added PluginDownloader plugin.
+
 ### Bug fixes
 * [Fix @String decode utf8 issue](https://github.com/ProgVal/Limnoria/commit/1cceeb7ad1ebb5668a269a75f8b38561314c3c66)
 * [Fix in Seen plugin : AssertionError: 'Someone was last seen in #test 0 seconds ago: *** test <test!user@host.domain.tld> has joined #test' does not match 'test has joined'](https://github.com/ProgVal/Limnoria/commit/e4f198ddf7532d575e52b0fda7fb1f6e2f72c2ef)
@@ -21,17 +25,14 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * [BadWords: Add support for +h](https://github.com/ProgVal/Limnoria/commit/945b34d5197b93e4a47eae01599fa41ef74cfd14)
 * [Web: Fix unicode issue in title snarfer](https://github.com/ProgVal/Limnoria/commit/3579701d2d0461ea9532201f0cb25937e1728c56)
 * [Math: Prevent users from using factorial() in @calc](https://github.com/ProgVal/Limnoria/commit/695078edeb91e5ff1eec728fedf0e0c27b55c505)
+* [Games: Add halfop support in @roulette](https://github.com/ProgVal/Limnoria/commit/ac3724d32602146cc1026d412efbdadd8e44af9b)
+* [Google: Added supybot.plugins.Google.oneToOne](https://github.com/ProgVal/Limnoria/commit/d5f3e1844fca8f3aa71ccf818c014337adc0c913)
 
 ### Internationalization related
 * _()-ize all strings displayed on IRC (including config)
 * Decorate all commands with @i18n.internationalizeDocstring
 * Generate messages.pot file, create directory locale/, and put fr.po in it (sometimes, there is also fi.po)
 * Added command @reloadlocale to Owner
-
-### Major features
-
-* Added PluginDownloader plugin.
-* [Network-specific nick](https://github.com/ProgVal/Limnoria/commit/e253fe1543a50133452648f576be25a027a9226f)
 
 ### Improvements
 * Status & Web: use %S converter
@@ -48,11 +49,19 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * [AutoMode: Add configurable delay](https://github.com/ProgVal/Limnoria/commit/e6032c68bc0e2004f7c0a312216472c87e389747)
 * [Unix: Add commands @sysuptime and @sysuname](https://github.com/ProgVal/Limnoria/commit/7de277d0522f18ef70d1fbfb56250d7825af0d4f)
 * [RSS: Allow feed entries sorting](https://github.com/ProgVal/Limnoria/commit/2486be44647f0d4a1e0cd5ddcb5d4ce17736f51f)
+* Alias: Add support for aliases [with dots](https://github.com/ProgVal/Limnoria/commit/94d09da44acbc90233ca4fb9cf12b62154dd3415) and [with pipes](https://github.com/ProgVal/Limnoria/commit/62d56dee186b1c8df92bb255d4d6b50994ff85ac) in them
+* [ShrinkUrl: Add ur1.ca support](https://github.com/ProgVal/Limnoria/commit/24d73eb1f86a6ad006d1e55670105536b367e89b)
 
 ### Limnoria specifics
 * [Misc: use Limnoria repo to display the latest version](https://github.com/ProgVal/Limnoria/commit/6c1699583b23f13b5a76f67a597505097df14cc3)
 
 # Core modifications
+
+### Major features
+* Embedded web server (required by some plugins).
+* SASL support
+* [Network-specific nick](https://github.com/ProgVal/Limnoria/commit/e253fe1543a50133452648f576be25a027a9226f)
+* Python 3 support (in addition to Python 2)
 
 ### Bug fixes
 * [Fix unicode bug](https://github.com/ProgVal/Limnoria/commit/f2a0b60e797311ada840075541b5d7568e839668)
@@ -69,10 +78,6 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * Created locale/ directory at root
 * [Update the wizard to ask for the language](https://github.com/ProgVal/Limnoria/commit/a234b0e92931004308bc04f2be114474119a7cf5)
 
-### Major features
-* Embedded web server (required by some plugins).
-* SASL support
-
 ### Improvements
 * [Add %S converter to format()](https://github.com/ProgVal/Limnoria/commit/e556fbde2e1f888ce79b19de30ae7e788ab7d75a)
 * [Add the special value <empty> to nItems()](https://github.com/ProgVal/Limnoria/commit/f3a579f3da26f70239a2e3f2675d12c11ecc2ab4)
@@ -82,6 +87,8 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * [SASL support](https://github.com/ProgVal/Limnoria/commit/e9697ffcf98fd1d0e33bc084d132902aec79b140)
 * [Allow logging disabling](https://github.com/ProgVal/Limnoria/commit/a5e8f8ede83073f32156d0a58f0756d728142362)
 * [Add the channel name in called-command logs](https://github.com/ProgVal/Limnoria/commit/590a992651fc1bae1b8d0aba16c37b28b47299b9)
+* [Add support for network-specific umodes](https://github.com/ProgVal/Limnoria/commit/e3d170d9fed35a4a55e3f959669dcc89973b0b5b)
+* [Make supybot.reply.OneToOne channel-specific](https://github.com/ProgVal/Limnoria/commit/fc9daa9953ba7c1a83aa19fea37ac0d800ce67a5)
 
 ### Limnoria specifics
 * [The default ident is now "limnoria" and no more "supybot"](https://github.com/ProgVal/Limnoria/commit/3e76a72e7c581ad3ec37cd8be31340c2cde958b9)

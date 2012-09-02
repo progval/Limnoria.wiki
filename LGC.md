@@ -51,6 +51,8 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * [RSS: Allow feed entries sorting](https://github.com/ProgVal/Limnoria/commit/2486be44647f0d4a1e0cd5ddcb5d4ce17736f51f)
 * Alias: Add support for aliases [with dots](https://github.com/ProgVal/Limnoria/commit/94d09da44acbc90233ca4fb9cf12b62154dd3415) and [with pipes](https://github.com/ProgVal/Limnoria/commit/62d56dee186b1c8df92bb255d4d6b50994ff85ac) in them
 * [ShrinkUrl: Add ur1.ca support](https://github.com/ProgVal/Limnoria/commit/24d73eb1f86a6ad006d1e55670105536b367e89b)
+* [RSS: Display "nice" error instead of traceback if fetch failed](https://github.com/ProgVal/Limnoria/commit/0c6320e9c1b7c196a37351991d3f1dfade1e1335) and [a fix](https://github.com/ProgVal/Limnoria/commit/ba876d7ddfb526dc982780201ac63cfbf22c7b7d)
+* [ShrinkUrl: Implement @expand](https://github.com/ProgVal/Limnoria/commit/e5e2db15b2380047d67fc1c854adc441dc60fd1e)
 
 ### Limnoria specifics
 * [Misc: use Limnoria repo to display the latest version](https://github.com/ProgVal/Limnoria/commit/6c1699583b23f13b5a76f67a597505097df14cc3)

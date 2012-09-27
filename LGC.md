@@ -53,7 +53,7 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * [ShrinkUrl: Add ur1.ca support](https://github.com/ProgVal/Limnoria/commit/24d73eb1f86a6ad006d1e55670105536b367e89b)
 * [RSS: Display "nice" error instead of traceback if fetch failed](https://github.com/ProgVal/Limnoria/commit/0c6320e9c1b7c196a37351991d3f1dfade1e1335) and [a fix](https://github.com/ProgVal/Limnoria/commit/ba876d7ddfb526dc982780201ac63cfbf22c7b7d)
 * [ShrinkUrl: Implement @expand](https://github.com/ProgVal/Limnoria/commit/e5e2db15b2380047d67fc1c854adc441dc60fd1e)
-
+* [Later: add @undo command](https://github.com/ProgVal/Limnoria/commit/24aa0b6754b6dda35fe63b70e0a2bc72913c5b0c)
 ### Limnoria specifics
 * [Misc: use Limnoria repo to display the latest version](https://github.com/ProgVal/Limnoria/commit/6c1699583b23f13b5a76f67a597505097df14cc3)
 

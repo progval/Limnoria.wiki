@@ -39,6 +39,7 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * [Owner: Being ignored for commands flood is now restricted to non-trusted users (instead of non-owners)](https://github.com/ProgVal/Limnoria/commit/1c07963a90b96ca6e83f30a82071e96e0207e378)
 * [Todo: Add allowThirdpartyReader config variable.](https://github.com/ProgVal/Limnoria/commit/a487451cc74fa11d676e2cedc23f931f031c1c49)
 * Time: Add @tztime command
+* [Later: add @undo command](https://github.com/ProgVal/Limnoria/commit/24aa0b6754b6dda35fe63b70e0a2bc72913c5b0c)
 * [Misc: Add --unloaded option.](https://github.com/ProgVal/Limnoria/commit/2f6acdf42f0d4b34f49a6259e4e34bd1f6cbc3e1)
 * [Channel: Allow owner to kban ops](https://github.com/ProgVal/Limnoria/commit/c0beda2422a26c0b2ba104e631861dc3e898e631)
 * [Admin: Add @clearq command.](https://github.com/ProgVal/Limnoria/commit/c677077a312382dd872fb7eabab7061a261e20ba)
@@ -53,7 +54,6 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * [ShrinkUrl: Add ur1.ca support](https://github.com/ProgVal/Limnoria/commit/24d73eb1f86a6ad006d1e55670105536b367e89b)
 * [RSS: Display "nice" error instead of traceback if fetch failed](https://github.com/ProgVal/Limnoria/commit/0c6320e9c1b7c196a37351991d3f1dfade1e1335) and [a fix](https://github.com/ProgVal/Limnoria/commit/ba876d7ddfb526dc982780201ac63cfbf22c7b7d)
 * [ShrinkUrl: Implement @expand](https://github.com/ProgVal/Limnoria/commit/e5e2db15b2380047d67fc1c854adc441dc60fd1e)
-* [Later: add @undo command](https://github.com/ProgVal/Limnoria/commit/24aa0b6754b6dda35fe63b70e0a2bc72913c5b0c)
 
 ### Limnoria specifics
 * [Misc: use Limnoria repo to display the latest version](https://github.com/ProgVal/Limnoria/commit/6c1699583b23f13b5a76f67a597505097df14cc3)

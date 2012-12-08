@@ -12,6 +12,9 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 ### Major features
 
 * Added PluginDownloader plugin.
+* [AutoMode: Add support for extra modes.](https://github.com/ProgVal/Limnoria/commit/4eb674843e17a4c4521df5dc75adfd207ace9471)
+* [MessageParser: Add support for global triggers.](https://github.com/ProgVal/Limnoria/commit/a565b7f7d7c24c0b18e293be21287fcd534b030e)
+* Added NickAuth plugin.
 
 ### Bug fixes
 * [Fix @String decode utf8 issue](https://github.com/ProgVal/Limnoria/commit/1cceeb7ad1ebb5668a269a75f8b38561314c3c66)
@@ -54,6 +57,10 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * [ShrinkUrl: Add ur1.ca support](https://github.com/ProgVal/Limnoria/commit/24d73eb1f86a6ad006d1e55670105536b367e89b)
 * [RSS: Display "nice" error instead of traceback if fetch failed](https://github.com/ProgVal/Limnoria/commit/0c6320e9c1b7c196a37351991d3f1dfade1e1335) and [a fix](https://github.com/ProgVal/Limnoria/commit/ba876d7ddfb526dc982780201ac63cfbf22c7b7d)
 * [ShrinkUrl: Implement @expand](https://github.com/ProgVal/Limnoria/commit/e5e2db15b2380047d67fc1c854adc441dc60fd1e)
+* [ChannelLogger: Add an on off config option for logging of joins parts and quits](https://github.com/ProgVal/Limnoria/commit/54a6425e553fbe7c7d3943bc31ffb7b2f94b9c35)
+* [Channel: Add @iban command.](https://github.com/ProgVal/Limnoria/commit/fe9c28ffa8a420c31c827fbc44a86c99e5f10363)
+* [Config: Add @reset command.](https://github.com/ProgVal/Limnoria/commit/0cd7bd857a42ddb94efa0a34803bea52648262c8)
+* [Channel: Add support for extended banmasks.](https://github.com/ProgVal/Limnoria/commit/93586d71f405b4de4490f524393ca1c5298ae370)
 
 ### Limnoria specifics
 * [Misc: use Limnoria repo to display the latest version](https://github.com/ProgVal/Limnoria/commit/6c1699583b23f13b5a76f67a597505097df14cc3)
@@ -73,6 +80,7 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * [Make the 'nick' converter honor supybot.protocols.irc.strictRfc.](https://github.com/ProgVal/Limnoria/commit/570e30f1b7cbba865188ef326872693125fda747)
 * [Enforce supybot.protocols.irc.strictRfc in the 'nick' converter](https://github.com/ProgVal/Limnoria/commit/570e30f1b7cbba865188ef326872693125fda747)
 * [Allow short banmasks](https://github.com/ProgVal/Limnoria/commit/18b16d84edc6050f282790c5fdcbd8679eb1dc94)
+* [Prevent traceback if an IRC server is designated with an IPv6 address](https://github.com/ProgVal/Limnoria/commit/929090c27940879637e9ade5bc4a297cdfa2b177)
 
 ### Internationalization related
 * [Add %v converter to format()](https://github.com/ProgVal/Limnoria/commit/8be4aaeff1fe8759427f24e80e510487c11f1642)
@@ -92,6 +100,10 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * [Add the channel name in called-command logs](https://github.com/ProgVal/Limnoria/commit/590a992651fc1bae1b8d0aba16c37b28b47299b9)
 * [Add support for network-specific umodes](https://github.com/ProgVal/Limnoria/commit/e3d170d9fed35a4a55e3f959669dcc89973b0b5b)
 * [Make supybot.reply.OneToOne channel-specific](https://github.com/ProgVal/Limnoria/commit/fc9daa9953ba7c1a83aa19fea37ac0d800ce67a5)
+* [Socks proxy support for Socket driver](https://github.com/ProgVal/Limnoria/commit/156b3d93e148a990b806b1b9ad10c8cb6323586e)
+* [Socket driver: Apply supybot.drivers.poll as soon as modified (do not require reconnect).](https://github.com/ProgVal/Limnoria/commit/6b881d6509ee06b90b27d517aae7357b35dcc837)
+* [Add support for URLs with authentication.](https://github.com/ProgVal/Limnoria/commit/3a7830097196f3206ceda606d86d551b86e6c59c)
+* [Add configuration variable conf.supybot.capabilities.private.](https://github.com/ProgVal/Limnoria/commit/fba70d15bc6a58ae0ca11fc9052069124b09a012)
 
 ### Limnoria specifics
 * [The default ident is now "limnoria" and no more "supybot"](https://github.com/ProgVal/Limnoria/commit/3e76a72e7c581ad3ec37cd8be31340c2cde958b9)

@@ -104,6 +104,7 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * [Socket driver: Apply supybot.drivers.poll as soon as modified (do not require reconnect).](https://github.com/ProgVal/Limnoria/commit/6b881d6509ee06b90b27d517aae7357b35dcc837)
 * [Add support for URLs with authentication.](https://github.com/ProgVal/Limnoria/commit/3a7830097196f3206ceda606d86d551b86e6c59c)
 * [Add configuration variable conf.supybot.capabilities.private.](https://github.com/ProgVal/Limnoria/commit/fba70d15bc6a58ae0ca11fc9052069124b09a012)
+* [select() support](https://github.com/ProgVal/Limnoria/commit/8cf094a62840df09bda0285be8bb9d262469e2f6)
 
 ### Limnoria specifics
 * [The default ident is now "limnoria" and no more "supybot"](https://github.com/ProgVal/Limnoria/commit/3e76a72e7c581ad3ec37cd8be31340c2cde958b9)

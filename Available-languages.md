@@ -16,11 +16,11 @@
 
 * **Translator:** Mkaysi
 * **Committer:** ProgVal (via pull requests)
-* **Translations state:** translation in progress
+* **Translations state:** translated in real time
 * **Priority:** medium
 * **We are looking for:** another translator would be cool, but not required
-* **Plugins:** 70%
-* **Core:** 0%
+* **Plugins:** 100%
+* **Core:** 10%
 
 ## French
 
@@ -30,15 +30,14 @@
 * **Priority:** high
 * **Plugins:** 100%
 * **Core:** 100%
-* **Core:** 0%
 
 ## German
 
-* **Translator:** Banton
-* **Committer:** ProgVal
+* **Translator:**
+* **Committer:**
 * **Priority:** medium
-* **Translations state:** translation in progress
-* **We are looking for:** another translator would be cool, but not required
+* **Translations state:** No active translator
+* **We are looking for:** a translator
 * **Plugins:** 0%
 * **Core:** 20%
 
@@ -46,11 +45,21 @@
 
 * **Translator:** skizzhg
 * **Committer:** ProgVal (via emails)
-* **Translations state:** translation in progress
+* **Translations state:** Complete
 * **Priority:** medium
 * **We are looking for:** another translator would be cool, but not required
-* **Plugins:** 80%
+* **Plugins:** 100%
 * **Core:** 100%
+
+## Spanish
+
+* **Translator:** Axew
+* **Committer:** 
+* **Priority:** medium
+* **Translations state:** not started
+* **We are looking for:** 
+* **Plugins:** 0%
+* **Core:** 0%
 
 ## Other languages
 

@@ -2,7 +2,7 @@ LGC stands for "Limnoria Git Content".
 
 Modifications made to Limnoria code (this list is not exhaustive). 
 
-As Gribble's features has been merged into Limnoria, you may also look at [this page](http://sourceforge.net/apps/mediawiki/gribble/index.php?title=Gribble_Project_Git_Repository), which lists all modifications made in Gribble (and incorporated into Limnoria).
+As Gribble's features has been merged into Limnoria, you may also look at [this page](http://sourceforge.net/apps/mediawiki/gribble/index.php?title=Gribble_Project_Git_Repository), which lists all modifications made in Gribble (and merged into Limnoria).
 
 # Plugins modifications
 

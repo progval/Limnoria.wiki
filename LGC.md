@@ -15,6 +15,7 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * [AutoMode: Add support for extra modes.](https://github.com/ProgVal/Limnoria/commit/4eb674843e17a4c4521df5dc75adfd207ace9471)
 * [MessageParser: Add support for global triggers.](https://github.com/ProgVal/Limnoria/commit/a565b7f7d7c24c0b18e293be21287fcd534b030e)
 * Added NickAuth plugin.
+* [Google: Added back a working @translate command.](https://github.com/ProgVal/Limnoria/commit/b2fdf834965674e16579aa1e930266c1d707fdd2)
 
 ### Bug fixes
 * [Fix @String decode utf8 issue](https://github.com/ProgVal/Limnoria/commit/1cceeb7ad1ebb5668a269a75f8b38561314c3c66)
@@ -31,6 +32,7 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * [Games: Add halfop support in @roulette](https://github.com/ProgVal/Limnoria/commit/ac3724d32602146cc1026d412efbdadd8e44af9b)
 * [Google: Added supybot.plugins.Google.oneToOne](https://github.com/ProgVal/Limnoria/commit/d5f3e1844fca8f3aa71ccf818c014337adc0c913)
 * [String: Fix vulnerability in @soundex](https://github.com/ProgVal/Limnoria/commit/f6209a90c2e720d0e1d1bf78bf8c6196c50693d6)
+* [Karma: Fix @dump](https://github.com/ProgVal/Limnoria/commit/6524dfd8c966cf2ab373631920583b85a7272a30)
 
 ### Internationalization related
 * _()-ize all strings displayed on IRC (including config)
@@ -64,6 +66,9 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * [Channel: Add support for extended banmasks.](https://github.com/ProgVal/Limnoria/commit/93586d71f405b4de4490f524393ca1c5298ae370)
 * [Config: Show the content of the new value of a config var, when it is not compatible with this config type.](https://github.com/ProgVal/Limnoria/commit/ad3f58efc2ac4d05c2a07bde2741ebf21da6a5be)
 * [Channel: Add @listbans command](https://github.com/ProgVal/Limnoria/commit/c46602d3f22856dc0b1625b9af607b38f78e97d5)
+* [MessageParser: Add supybot.MessageParser.maxTriggers variable.](https://github.com/ProgVal/Limnoria/commit/4069b2eba19f46b7913b446d75e41c4041ba808c)
+* [MessageParser: Order @list output with id, instead of random order.](https://github.com/ProgVal/Limnoria/commit/42f5b02d3011d2bf47f587a44453a5295e5e49f0)
+* [Karma: Display the new karma when it is updated.](https://github.com/ProgVal/Limnoria/commit/3137db859f0e733a5e44308357db47c8bbcfa609)
 
 ### Limnoria specifics
 * [Misc: use Limnoria repo to display the latest version](https://github.com/ProgVal/Limnoria/commit/6c1699583b23f13b5a76f67a597505097df14cc3)
@@ -84,6 +89,9 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * [Enforce supybot.protocols.irc.strictRfc in the 'nick' converter](https://github.com/ProgVal/Limnoria/commit/570e30f1b7cbba865188ef326872693125fda747)
 * [Allow short banmasks](https://github.com/ProgVal/Limnoria/commit/18b16d84edc6050f282790c5fdcbd8679eb1dc94)
 * [Prevent traceback if an IRC server is designated with an IPv6 address](https://github.com/ProgVal/Limnoria/commit/929090c27940879637e9ade5bc4a297cdfa2b177)
+* [utils.web.HtmlToText: Convert html entities instead of stripping them.](https://github.com/ProgVal/Limnoria/commit/77f614be869df519c75115a654ed041b295e8bec)
+* [Prevent traceback if supybot.replies.genericNoCapability is empty.](https://github.com/ProgVal/Limnoria/commit/13a633eea44743e7fb12cccdd646b54960a7494d)
+* [Fix RFC-compliance of privmsgs/notices/kicks/whois/...](https://github.com/ProgVal/Limnoria/commit/574d73c14e177ce03cf9093a038c89fe1c45ecd0)
 
 ### Internationalization related
 * [Add %v converter to format()](https://github.com/ProgVal/Limnoria/commit/8be4aaeff1fe8759427f24e80e510487c11f1642)
@@ -111,6 +119,7 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * [Support for context manager to edit a variable and then reset it](https://github.com/ProgVal/Limnoria/commit/4e8c35dd0c76bdf4b65e942596e68c4e41ae28df)
 * [registry.Json config type](https://github.com/ProgVal/Limnoria/commit/d8bd1f6f920fe4d6892206f1b88c57c054fb4a72)
 * [Initialize list of bans properly](https://github.com/ProgVal/Limnoria/commit/6a06ca991145d7b02c162e5f06b5520306f15b79)
+* [Print extra debug data in the logs.](https://github.com/ProgVal/Limnoria/commit/d753df9d0cf56f7e49ec0c9103407e680ef210fb)
 
 ### Limnoria specifics
 * [The default ident is now "limnoria" and no more "supybot"](https://github.com/ProgVal/Limnoria/commit/3e76a72e7c581ad3ec37cd8be31340c2cde958b9)

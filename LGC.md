@@ -33,6 +33,10 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * [Google: Added supybot.plugins.Google.oneToOne](https://github.com/ProgVal/Limnoria/commit/d5f3e1844fca8f3aa71ccf818c014337adc0c913)
 * [String: Fix vulnerability in @soundex](https://github.com/ProgVal/Limnoria/commit/f6209a90c2e720d0e1d1bf78bf8c6196c50693d6)
 * [Karma: Fix @dump](https://github.com/ProgVal/Limnoria/commit/6524dfd8c966cf2ab373631920583b85a7272a30)
+* [Misc: Fix ignoring of user flooding with invalid commands in private.](https://github.com/ProgVal/Limnoria/commit/d8df5cc6506aa3de8b57a9054fa55cc94c11096a)
+* [Anonymous: Fix use of pipes.](https://github.com/ProgVal/Limnoria/commit/8701002ff93001862b7afd217592cd44943e5a1c) (+ [a fix](https://github.com/ProgVal/Limnoria/commit/bf761f52e4dab3f2f7a3d69560302319f4338613)
+* [ChannelStats: Fix bug when conf.supybot.databases.plugins.channelSpecific is true (KeyError in channels list).](https://github.com/ProgVal/Limnoria/commit/115f8001fe14f1d5a5b75ae540958d59a73d2039)
+* [RSS: Fix formating if newline character in an entry title.](https://github.com/ProgVal/Limnoria/commit/0537166502d23472072f964030c202946f1219e4)
 
 ### Internationalization related
 * _()-ize all strings displayed on IRC (including config)
@@ -69,6 +73,12 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * [MessageParser: Add supybot.MessageParser.maxTriggers variable.](https://github.com/ProgVal/Limnoria/commit/4069b2eba19f46b7913b446d75e41c4041ba808c)
 * [MessageParser: Order @list output with id, instead of random order.](https://github.com/ProgVal/Limnoria/commit/42f5b02d3011d2bf47f587a44453a5295e5e49f0)
 * [Karma: Display the new karma when it is updated.](https://github.com/ProgVal/Limnoria/commit/3137db859f0e733a5e44308357db47c8bbcfa609)
+* [RSS: add supybot.plugins.RSS.announcementSeparator.](https://github.com/ProgVal/Limnoria/commit/61eb0fd3f82dd1f26d3b9231cb463e6e65b81744)
+* [Misc: Add supybot.plugins.Misc.mores.](https://github.com/ProgVal/Limnoria/commit/7a71ecb9f91d96b0d6bb96018f2ab904cba48eb5)
+* [Seen: Add supybot.plugins.Seen.showLastMessage.](https://github.com/ProgVal/Limnoria/commit/243cc0b9981cc684cab2c2eaa84172bb583d070b)
+* [ChannelLogger: Add capability that disables logging of all messages from a user.](https://github.com/ProgVal/Limnoria/commit/fe540b36201ac144ef6645d79e2553826d80e033)
+* [Factoids: Add supybot.plugins.Factoids.requireVoice.](https://github.com/ProgVal/Limnoria/commit/1090c4623ff601cd1f09889c2111dd460c13ffb9)
+* [Channel: Log when the bot is kicked.](https://github.com/ProgVal/Limnoria/commit/d0f50fb388c91ecc49eac51b4d07d51409e19a29)
 
 ### Limnoria specifics
 * [Misc: use Limnoria repo to display the latest version](https://github.com/ProgVal/Limnoria/commit/6c1699583b23f13b5a76f67a597505097df14cc3)
@@ -80,6 +90,7 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * SASL support
 * [Network-specific nick](https://github.com/ProgVal/Limnoria/commit/e253fe1543a50133452648f576be25a027a9226f)
 * Python 3 support (in addition to Python 2)
+* [GPG authentication](https://github.com/ProgVal/Limnoria/commit/2d4914bc997a1e28bd98e212e4513183bbf6d474)
 
 ### Bug fixes
 * [Fix unicode bug](https://github.com/ProgVal/Limnoria/commit/f2a0b60e797311ada840075541b5d7568e839668)
@@ -120,6 +131,9 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * [registry.Json config type](https://github.com/ProgVal/Limnoria/commit/d8bd1f6f920fe4d6892206f1b88c57c054fb4a72)
 * [Initialize list of bans properly](https://github.com/ProgVal/Limnoria/commit/6a06ca991145d7b02c162e5f06b5520306f15b79)
 * [Print extra debug data in the logs.](https://github.com/ProgVal/Limnoria/commit/d753df9d0cf56f7e49ec0c9103407e680ef210fb)
+* [Add supybot.abuse.flood.interval.](https://github.com/ProgVal/Limnoria/commit/8f6063135ef09e4190dcde5ddde8a59b1b889c3e)
+* Add hasVoice+, hasHalfop+ (and hasOp+) converters to wrap.
+* [New syntax for wrap(). Now supports being used as a Python decorator with arguments](https://github.com/ProgVal/Limnoria/commit/66025cf7e412790bc8943f169324f923129e92c2)
 
 ### Limnoria specifics
 * [The default ident is now "limnoria" and no more "supybot"](https://github.com/ProgVal/Limnoria/commit/3e76a72e7c581ad3ec37cd8be31340c2cde958b9)

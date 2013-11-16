@@ -2,9 +2,13 @@ This is the "easy to follow" guide to installing supybot. The installation docum
 
 = Dependencies =
 
-Here's the list of recommended software to run Supybot:
-* Supybot is written in [http://www.python.org/ Python], and requires Python 2.4 or greater (but not Python 3). 
-* [http://twistedmatrix.com/ Twisted framework] 1.2.0 or greater (optional, you probably don't need it).
+Here's the list of required software to run Supybot:
+* Supybot is written in [http://www.python.org/ Python], and requires Python 2.6 or greater
+
+And recommanded software:
+* [https://code.google.com/p/pysqlite/ PySQLite] -- Version 3.x (most Python distributions include it by default)
+* [http://twistedmatrix.com/trac/ Twisted] -- Version 1.2.0 or greater (unless you actually want to use Twisted, you don't actually need it)
+* [http://www.sqlalchemy.org/ SQLAlchemy] -- If you want the Aka plugin (and probably other plugins in the future)
 
 =Installation: UNIX/Linux/BSD=
 

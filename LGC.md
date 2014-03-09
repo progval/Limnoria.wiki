@@ -33,7 +33,7 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * [String: Fix vulnerability in @soundex](https://github.com/ProgVal/Limnoria/commit/f6209a90c2e720d0e1d1bf78bf8c6196c50693d6)
 * [Karma: Fix @dump](https://github.com/ProgVal/Limnoria/commit/6524dfd8c966cf2ab373631920583b85a7272a30)
 * [Misc: Fix ignoring of user flooding with invalid commands in private.](https://github.com/ProgVal/Limnoria/commit/d8df5cc6506aa3de8b57a9054fa55cc94c11096a)
-* [Anonymous: Fix use of pipes.](https://github.com/ProgVal/Limnoria/commit/8701002ff93001862b7afd217592cd44943e5a1c) (+ [a fix](https://github.com/ProgVal/Limnoria/commit/bf761f52e4dab3f2f7a3d69560302319f4338613)
+* [Anonymous: Fix use of pipes.](https://github.com/ProgVal/Limnoria/commit/8701002ff93001862b7afd217592cd44943e5a1c) (+ [a fix](https://github.com/ProgVal/Limnoria/commit/bf761f52e4dab3f2f7a3d69560302319f4338613))
 * [ChannelStats: Fix bug when conf.supybot.databases.plugins.channelSpecific is true (KeyError in channels list).](https://github.com/ProgVal/Limnoria/commit/115f8001fe14f1d5a5b75ae540958d59a73d2039)
 * [RSS: Fix formating if newline character in an entry title.](https://github.com/ProgVal/Limnoria/commit/0537166502d23472072f964030c202946f1219e4)
 * [Topic: allow @save to be called even if the bot is not opped.](https://github.com/ProgVal/Limnoria/commit/8095f342503a27176853fe2da2bd4260f986c6ed)

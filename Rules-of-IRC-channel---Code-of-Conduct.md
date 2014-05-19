@@ -38,6 +38,15 @@ Bots are not allowed in #limnoria. If you want to test your bot or show somethin
 
 ### General help
 
+* Please give as much information on your issue as possible.
+    * If you must paste something that is more than one line, please use [pastebin](http://supybot.aperio.fr/paste/).
+        * If you are coding something, please send the full code and not only snippet.
+            * You should also mention where does the issue happen.
+    * What did you try to do? What happened instead?
+    * Which version of Supybot do you have?
+        * You can it with the `version` command or if your bot doesn't start, `supybot --version` in the terminal.
+    * Which Python version are you using? `version` should show it too or if it doesn't, `python --version` or `pythonX --version` should tell it to you if you know which major version of Python you are using.
+
 ### Channel emergency
 
 * In case there is troubling user or bot on the channel, you can alert the ops with the alert command. It can also be called in PM. `/msg limnoria channel alert #limnoria <message about what you need help with.>`

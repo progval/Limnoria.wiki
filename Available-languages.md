@@ -13,7 +13,7 @@
 
 ## Finnish
 
-* **Translator:** Mkaysi
+* **Translator:** Mikaela
 * **Committer:** ProgVal (via pull requests)
 * **Translations state:** translated in real time
 * **We are looking for:** another translator would be cool, but not required

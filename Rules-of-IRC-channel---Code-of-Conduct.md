@@ -33,3 +33,12 @@ Other rules:
 ### Bots
 
 Bots are not allowed in #limnoria. If you want to test your bot or show something to someone, do it on #limnoria-bots.
+
+## Getting help
+
+### General help
+
+### Channel emergency
+
+* In case there is troubling user or bot on the channel, you can alert the ops with the alert command. It can also be called in PM. `/msg limnoria channel alert #limnoria <message about what you need help with.>`
+    * If you cannot reach any channel op (they all are away or somewhere), you can ask at #freenode. They have been authorized to take action in case of emergency (*!*@freenode/staff/* has the +o flag).

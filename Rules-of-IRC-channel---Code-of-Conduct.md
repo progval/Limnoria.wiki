@@ -30,7 +30,7 @@ Other rules:
 * Please do not abuse Limnoria; query it or use #limnoria-bots
 * Speak English. French chat is at #supybot-fr
 * Don't comment on how other people are.
-    * We can be ABGILPQT+ (A*, Bi*, Gay, Intersex. Lebian, Pan*, Queer, Trans* or anything else) and there is nothing wrong with it.
+    * We can be ABGILPQT+ (A*, Bi*, Gay, Intersex. Lesbian, Pan*, Queer, Trans* or anything else) and there is nothing wrong with it.
         * If you think that there is something wrong with it, #Limnoria isn't the right place for you (and neither is [freenode according to what is off-topic for them.](http://freenode.net/policy.shtml#offtopic))
 
 ### Bots

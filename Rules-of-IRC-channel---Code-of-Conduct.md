@@ -22,7 +22,7 @@ The most common rules must be followed in the channel:
 * No copyright-violating links or help
 * No misgendering people
     * If you are unsure which pronouns to use, please ask them or use [gender neutral pronouns](http://en.wikipedia.org/wiki/Gender-specific_and_gender-neutral_pronouns#Alternatives_to_generic_he).
-    * This also ignores words like "guy(s)" or "man" or "bro" and others.
+    * This also includes words like "guy(s)" or "man" or "bro" and others.
 
 Other rules:
 

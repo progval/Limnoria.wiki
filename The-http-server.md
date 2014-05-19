@@ -38,7 +38,7 @@ You may also want to have Apache behind Supybot's HTTP server, if you want to us
 ```
     
 
-# Using the HTTP server in a plugin (for developpers)
+# Using the HTTP server in a plugin (for developers)
 
 Let's try to make a basic dictionary about Supybot! We'll call it Supystory.
 

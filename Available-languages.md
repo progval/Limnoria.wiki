@@ -2,8 +2,8 @@
 
 # Explanation the translation states items
 
-* **Translator:** The guy who translates
-* **Committer:** The guy who get the translation from the translator and push it to the repository
+* **Translator:** The person who translates
+* **Committer:** The person who get the translation from the translator and push it to the repository
 * **Translations state:** In what state is the translation? real-time / active / translation in progress / inactive / abandonned
 * **We are looking for:** The jobs we are hiring
 * **Plugins:** The percentage of translation made in the plugins (.po file only)

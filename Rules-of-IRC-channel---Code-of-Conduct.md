@@ -29,6 +29,9 @@ Other rules:
 * Off topic is mostly tolerated
 * Please do not abuse of Limnoria. Query it or use #limnoria-bots
 * Please don't speak French. French chat is at #supybot-fr
+* Don't comment the way that other people are.
+    * We can be ABGILPQT+ (A*, Bi*, Gay, Intersex. Lebian, Pan*, Queer, Trans* or anything else) and there is nothing wrong with it.
+        * If you think that there is something wrong with it, #Limnoria isn't the correct place for you to be and neither is [freenode according to what is off-topic for them.](http://freenode.net/policy.shtml#offtopic)
 
 ### Bots
 

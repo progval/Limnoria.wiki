@@ -18,7 +18,7 @@
 * **Translations state:** translated in real time
 * **We are looking for:** another translator would be cool, but not required
 * **Plugins:** 100%
-* **Core:** 10%
+* **Core:** 100%
 
 ## French
 

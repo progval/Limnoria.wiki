@@ -24,7 +24,7 @@ The most common rules must be followed in the channel:
     * If you are unsure which pronouns to use, please ask them or use [gender neutral pronouns](http://en.wikipedia.org/wiki/Gender-specific_and_gender-neutral_pronouns#Alternatives_to_generic_he).
     * This also includes words like "guy(s)" or "man" or "bro" and others.
         * Not everyone is a "guy".
-        * "But they are gender neutral, look at the dictionary!
+        * "But they are gender neutral, look at the dictionary!"
             * Is masculinity / male default gender for everyone? Is it gender neutral? No, it's not, so you shouldn't default to it.
             * "Bro" - It's very unlikely that we are relatives.
 

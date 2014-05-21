@@ -33,9 +33,9 @@ Other rules:
 * Off-topic talk is mostly tolerated.
 * Please do not abuse Limnoria; query it or use #limnoria-bots
 * Speak English. French chat is at #supybot-fr
-* Don't comment on how other people are.
-    * We can be ABGILPQT+ (A*, Bi*, Gay, Intersex. Lesbian, Pan*, Queer, Trans* or anything else) and there is nothing wrong with it.
-        * If you think that there is something wrong with it, #Limnoria isn't the right place for you (and neither is [freenode according to what is off-topic for them.](http://freenode.net/policy.shtml#offtopic))
+* Respect everyone.
+    * Don't be a racist, don't be an ableist, anti-ABGILPQT+ (A*, Bi*, Gay, Intersex. Lesbian, Pan*, Queer, Trans* or any other gender/sexual/romantic orientation), classist, racist, sexist, …
+    * If you do not agree with this, #Limnoria isn't the right place for you (and neither is [freenode according to what is off-topic for them.](http://freenode.net/policy.shtml#offtopic))
 
 ### Bots
 

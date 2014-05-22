@@ -39,6 +39,7 @@ Other rules:
 * Please do not send people private messages without asking
     * Please keep the support requests on channel.
 * Please do not address your support questions to specific people. There are many people who most probably can answer to you.
+* Please do not ask the same question in multiple Supybot channels at the same time. Many helpers are in more than one channel and it's not fair for them or the other people seeking support.
 
 ### Bots
 

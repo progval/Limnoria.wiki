@@ -28,9 +28,6 @@ The most common rules must be followed in the channel:
         * "But they are gender neutral, look at the dictionary!"
             * Is masculinity / male default gender for everyone? Is it gender neutral? No, it's not, so you shouldn't default to it.
             * "Bro" - It's very unlikely that we are relatives.
-
-Other rules:
-
 * Off-topic talk is mostly tolerated.
 * Please do not abuse Limnoria; query it or use #limnoria-bots
 * Speak English. French chat is at #supybot-fr

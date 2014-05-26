@@ -74,7 +74,7 @@ The steps are essentially the same as those of the previous section, except ther
 
 ==Install Python==
 
-Download the latest Python 2 installer from http://python.org, (Python 2.7, as of Mars 6, 2011) and run it to install Python.
+Download the latest Python 2 installer from http://python.org, (Python 2.7, as of March 6, 2011) and run it to install Python.
 
 The rest of this document will assume that you have Python 2.7, and thus that your install directory is ''C:\Python27''.
 

@@ -5,11 +5,11 @@
 
 ### Channels
 
-We have two channels: #limnoria and #limnoria-bots, both hosted at Freenode.
+We have three channels: #limnoria,#limnoria-bots,#limnoria-verbose, all of them hosted at Freenode. #Limnoria is the main support channel, #limnoria-bots is bot testing channel and #limnoria-verbose is channel for verbose announcements about the repository.
 
 ### Operators
 
-Voiced people are contributors to the project, and the only opped user is Limnoria the bot. Limnoria's prefixes are @ and ;;
+The only opped user is Limnoria the bot. Limnoria's prefixes are `@` and `;;`.
 
 ## Rules
 

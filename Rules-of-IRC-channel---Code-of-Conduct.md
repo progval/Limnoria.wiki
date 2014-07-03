@@ -32,8 +32,8 @@ The most common rules must be followed in the channel:
 * Please do not abuse Limnoria; query it or use #limnoria-bots
 * Speak English. French chat is at #supybot-fr
 * Respect everyone.
-    * Don't be a prejudice in any way. This includes not being ableist, anti-ABGILPQT+ (A*, Bi*, Gay, Intersex. Lesbian, Pan*, Queer, Trans* or any other gender/sexual/romantic orientation), classist, sexist, racist, etc…
-    * If you cannot act appropriately according to these guidelines, #Limnoria isn't the right place for you (and neither is [freenode according to what is off-topic for them.](http://freenode.net/policy.shtml#offtopic))
+    * Don't engage in prejudice in any way. This includes not being ableist, anti-ABGILPQT+ (A*, Bi*, Gay, Intersex. Lesbian, Pan*, Queer, Trans* or any other gender/sexual/romantic orientation), classist, sexist, racist, etc…
+    * If you cannot act appropriately according to these guidelines, #Limnoria isn't the right place for you (and neither is freenode [according to what is off-topic for them.](http://freenode.net/policy.shtml#offtopic))
 * Please do not send people private messages without asking.
     * Please keep the support requests on channel. This way if someone else has your issue, they can learn from the solution too.
 * Please do not address your support questions to specific people. There are many people who most probably can answer to you.

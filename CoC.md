@@ -1,4 +1,4 @@
-# Rules of the IRC channel / Code of Conduct
+# Code of Conduct
 
 ## Introduction
 

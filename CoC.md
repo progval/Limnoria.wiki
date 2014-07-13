@@ -17,7 +17,7 @@ The only opped user is Limnoria the bot. Limnoria's prefixes are `@` and `;;`.
 The most common rules must be followed in the channel:
 
 * No flooding.
-    * Limnoria has AttackProtector loaded and will punish from that.
+    * Limnoria has AttackProtector loaded and will punish those who do.
 * No spam.
 * No illegal activities.
 * No copyright-violating links or help.
@@ -26,14 +26,14 @@ The most common rules must be followed in the channel:
     * This also includes words like "guy(s)" or "man" or "bro" and others.
         * Not everyone is a "guy".
         * "But they are gender neutral, look at the dictionary!"
-            * Is masculinity / male default gender for everyone? Is it gender neutral? No, it's not, so you shouldn't default to it.
+            * Is masculinity the default gender for everyone? Is it gender neutral? No it's not, so you shouldn't default to it.
             * "Bro" - It's very unlikely that we are (male) relatives.
 * Off-topic talk is mostly tolerated.
 * Please do not abuse Limnoria; query it or use #limnoria-bots
 * Speak English. French chat is at #supybot-fr
 * Respect everyone.
     * Don't engage in prejudice in any way. This includes not being ableist, anti-ABGILPQT+ (A*, Bi*, Gay, Intersex, Lesbian, Pan*, Queer, Trans* or any other gender/sexual/romantic orientation), classist, sexist, racist, etc…
-    * If you cannot act appropriately according to these guidelines, #Limnoria isn't the right place for you (and neither is freenode [according to what is off-topic for them.](http://freenode.net/policy.shtml#offtopic))
+    * If you cannot act appropriately according to these guidelines, #Limnoria isn't the right place for you ([and neither is freenode](http://freenode.net/policy.shtml#offtopic))
 * Please do not send people private messages without asking.
     * Please keep the support requests on #limnoria. This way if someone else has your issue, they can learn from the solution too.
 * Please do not address your support questions to specific people. There are many people who most probably can answer to you.

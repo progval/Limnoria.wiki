@@ -1,11 +1,10 @@
 # Rules of the IRC channel / Code of Conduct
 
-
 ## Introduction
 
 ### Channels
 
-We have three channels: #limnoria, #limnoria-bots, and #limnoria-verbose, all of which are hosted on Freenode. #limnoria is the main support channel, #limnoria-bots is for bot testing, and #limnoria-verbose is for verbose announcements about the repository.
+We have three channels: #limnoria, #limnoria-bots, and #limnoria-verbose, all of which are hosted on freenode. #limnoria is the main support channel, #limnoria-bots is for bot testing, and #limnoria-verbose is for verbose announcements about the repository.
 
 ### Operators
 
@@ -18,16 +17,17 @@ The only opped user is Limnoria the bot. Limnoria's prefixes are `@` and `;;`.
 The most common rules must be followed in the channel:
 
 * No flooding.
+    * Limnoria has AttackProtector loaded and will punish from that.
 * No spam.
 * No illegal activities.
 * No copyright-violating links or help.
-* And please don't misgender people
+* Don't misgender people
     * If you are unsure which pronouns to use, please ask them or use [gender neutral pronouns](http://en.wikipedia.org/wiki/Gender-specific_and_gender-neutral_pronouns#Alternatives_to_generic_he).
     * This also includes words like "guy(s)" or "man" or "bro" and others.
         * Not everyone is a "guy".
         * "But they are gender neutral, look at the dictionary!"
             * Is masculinity / male default gender for everyone? Is it gender neutral? No, it's not, so you shouldn't default to it.
-            * "Bro" - It's very unlikely that we are relatives.
+            * "Bro" - It's very unlikely that we are (male) relatives.
 * Off-topic talk is mostly tolerated.
 * Please do not abuse Limnoria; query it or use #limnoria-bots
 * Speak English. French chat is at #supybot-fr
@@ -35,7 +35,7 @@ The most common rules must be followed in the channel:
     * Don't engage in prejudice in any way. This includes not being ableist, anti-ABGILPQT+ (A*, Bi*, Gay, Intersex, Lesbian, Pan*, Queer, Trans* or any other gender/sexual/romantic orientation), classist, sexist, racist, etc…
     * If you cannot act appropriately according to these guidelines, #Limnoria isn't the right place for you (and neither is freenode [according to what is off-topic for them.](http://freenode.net/policy.shtml#offtopic))
 * Please do not send people private messages without asking.
-    * Please keep the support requests on channel. This way if someone else has your issue, they can learn from the solution too.
+    * Please keep the support requests on #limnoria. This way if someone else has your issue, they can learn from the solution too.
 * Please do not address your support questions to specific people. There are many people who most probably can answer to you.
 * Please do not ask the same question in multiple Supybot channels at the same time. Many helpers are in more than one channel and it's not fair for them or the other people seeking support.
 * Please do not ask to ask. If you have a question, just outright ask it directly.

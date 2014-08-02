@@ -26,7 +26,7 @@ The most common rules should be followed in the channel:
 * Off-topic talk is mostly tolerated.
 * Please do not abuse Limnoria; query it or use #limnoria-bots.
 * Speak English. French chat is at #supybot-fr.
-* Respect everyone. Don't engage in prejudice in any way. This includes racism, sexism, ableism, etc.
+* Respect everyone. Don't engage in prejudice in any way. This includes racism, sexism, homophobia, ableism, etc.
     * If you can't act appropriately, #Limnoria isn't the right place for you ([and neither is freenode!](http://freenode.net/policy.shtml#offtopic))
 * Please do not send people private messages without asking.
     * Please keep the support requests on #limnoria. This way if someone else has your issue, they can learn from the solution too.

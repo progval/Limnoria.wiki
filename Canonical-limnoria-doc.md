@@ -1,4 +1,4 @@
-# Doc about the Limnora opped at #limnoria at Freenode
+# #limnoria@Freenode's Limnoria (opped)
 
 # Factoids
 
@@ -11,7 +11,7 @@ There is two kind of factoids:
 
 Here is the list:
 
-### Static factoids:
+### Static fact
 * `git`: link to the Limnoria Web repository
 * `git-pl`: link to the ProgVal/Supybot-plugins Web repository
 * `wiki`: link to this wiki

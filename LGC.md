@@ -15,6 +15,7 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * Added NickAuth plugin.
 * [Google: Added back a working @translate command.](https://github.com/ProgVal/Limnoria/commit/b2fdf834965674e16579aa1e930266c1d707fdd2)
 * Added Aka plugin.
+* Rewrote RSS plugin to be more readable
 
 ### Bug fixes
 * [Fix @String decode utf8 issue](https://github.com/ProgVal/Limnoria/commit/1cceeb7ad1ebb5668a269a75f8b38561314c3c66)
@@ -37,10 +38,14 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * [ChannelStats: Fix bug when conf.supybot.databases.plugins.channelSpecific is true (KeyError in channels list).](https://github.com/ProgVal/Limnoria/commit/115f8001fe14f1d5a5b75ae540958d59a73d2039)
 * [RSS: Fix formating if newline character in an entry title.](https://github.com/ProgVal/Limnoria/commit/0537166502d23472072f964030c202946f1219e4)
 * [Topic: allow @save to be called even if the bot is not opped.](https://github.com/ProgVal/Limnoria/commit/8095f342503a27176853fe2da2bd4260f986c6ed)
+* [Unix: Remove FD leak](https://github.com/ProgVal/Limnoria/commit/bc4cfb96ddf922feaadf0c5da717c70a13ec1e3b)
+* [MessageParser: Fix crash if not all captured groups are used](https://github.com/ProgVal/Limnoria/commit/121cc1772eecc055d12cd91c1bef2c3345aa3843)
+* [Network: Support multiple 319 answers in @whois](https://github.com/ProgVal/Limnoria/commit/66d0a7acdd1eff78a40a6bfb138f1a4ee905030c)
 
 ### Security fixes
 
 * [Web: Prevent memory bomb when calling commands with an URL to a page sending crafted requests.](https://github.com/ProgVal/Limnoria/commit/d8a4ef8421422324bede067d3964b0b7ee60079e) and [a fix](https://github.com/ProgVal/Limnoria/commit/790bda46645925a9d9d99669db63c5b0ec0c94e1)
+* [Filter: Prevent infinite loop on characters encoded on more than one byte](https://github.com/ProgVal/Limnoria/commit/0e5694e9c74a809ca74f31e735b9351c03e9336b)
 
 ### Internationalization related
 * _()-ize all strings displayed on IRC (including config)
@@ -88,6 +93,14 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * [User: Make arguments handling of '@user hostmask remove' similar to '@user hostmask add' 's](https://github.com/ProgVal/Limnoria/commit/269f22a84b758f86cb2edafc736d890def38a9a7)
 * Topic: Add supybot.plugins.Topic.alwaysSetOnJoin : [one](https://github.com/ProgVal/Limnoria/commit/b57be07f1cb374951a4ac3aed6b70ecbe04075aa), [two](https://github.com/ProgVal/Limnoria/commit/410472c3177ca2c85f42d21aec147a1ba2aa2dda), and [three](https://github.com/ProgVal/Limnoria/commit/43f1e5cd248cd0a5c12eeff8b4e55430db249cbc)
 * [Format: Add command @stripformatting.](https://github.com/ProgVal/Limnoria/commit/83a2895e18a9360e15da6ad1ea31d2c1cc5889f1)
+* [AutoMode: Add “auto*” capabilities to override configuration variables](https://github.com/ProgVal/Limnoria/commit/19066b62a3c923f33dfaaba36c3e8fa140000cdf)
+* [Time: Make argument of @at optional](https://github.com/ProgVal/Limnoria/commit/9ff1483da29d1e97c6df708d1d0db1a6daad252f)
+* [Seen: Allow wildcards for @seen](https://github.com/ProgVal/Limnoria/commit/38405e8d879400020cf3e299b713a83f139328a5)
+* [Network: Add @cmdall command](https://github.com/ProgVal/Limnoria/commit/051b0e899467dd1d2041e7e4c54c3b00b0280056) and [two](https://github.com/ProgVal/Limnoria/commit/974dc00d294b5fe5953224b13cde236b9f61293d) [fixes](https://github.com/ProgVal/Limnoria/commit/b8fa70172a59ef5994d52408cac8fe675e2b40ce)
+* [Unix: Add @shell command](https://github.com/ProgVal/Limnoria/commit/322023c0117556099864a82a1513c0c54707b482)
+* [Utilities: Add @sort command](https://github.com/ProgVal/Limnoria/commit/bfa45a6da888c66e275a7b9abc99a0a662320387) and [number support](https://github.com/ProgVal/Limnoria/commit/bfb305e2b8cec0523d2f3769b374667d5c7303ef)
+* [Filter: Improve speed of @unuid](https://github.com/ProgVal/Limnoria/commit/0888104e28da8f691dddafd3d494df613fa94a87)
+
 
 ### Limnoria specifics
 * [Misc: use Limnoria repo to display the latest version](https://github.com/ProgVal/Limnoria/commit/6c1699583b23f13b5a76f67a597505097df14cc3)
@@ -97,8 +110,9 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 ### Major features
 * Embedded web server (required by some plugins).
 * SASL support
-* [Network-specific nick](https://github.com/ProgVal/Limnoria/commit/e253fe1543a50133452648f576be25a027a9226f)
+* [Network-specific nick](https://github.com/ProgVal/Limnoria/commit/e253fe1543a50133452648f576be25a027a9226f) and [network-specific ident and username](https://github.com/ProgVal/Limnoria/commit/9d084e2e7035b44306b5534d1ca9e818f4c72827)
 * Python 3 support (in addition to Python 2)
+* Pypy and Pypy3 support
 * [GPG authentication](https://github.com/ProgVal/Limnoria/commit/2d4914bc997a1e28bd98e212e4513183bbf6d474)
 * [Try all IP addresses when connecting to a domain with multiple addresses](https://github.com/ProgVal/Limnoria/commit/2016983d3544e827c0cb0192464185ff83f1f7bb)
 * [Add certfp support.](https://github.com/ProgVal/Limnoria/commit/e65a722b2f6d09dc082dd7646327b487ac4244b5)
@@ -119,6 +133,10 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * [registry: Make subvalues inherit privacy.](https://github.com/ProgVal/Limnoria/commit/359d3c633d23d9b905f6528ff9fa4f2eccde1222) (used for channel-specific private variables)
 * [irclib: Prevent crash if 324 or 329 is not received after any other post-join messages.](https://github.com/ProgVal/Limnoria/commit/677f7fdd6fe4d119aa36a468d856d8957601f456)
 * [Socket: Trigger reconnect if socket file number has been set to -1.](https://github.com/ProgVal/Limnoria/commit/9d2c43d2f4e3854156649996275b3ece00ee0497)
+* [irclib: Add support for +I and -I modes](https://github.com/ProgVal/Limnoria/commit/ff5d83e7e6b2d7887711cdca801ff4a2f819e18e)
+* [Fix invalid commands count](https://github.com/ProgVal/Limnoria/commit/74a36c8cfc45edea6299acfcfcc3d9c31260a14e)
+* [Python3.4 compatiblity: [logging library](https://github.com/ProgVal/Limnoria/commit/ad3deb7c21ba156f5c19da32fa642de6a31605ad) and [utils.get.safeEval](https://github.com/ProgVal/Limnoria/commit/28536f05281f643c83c24df81dc222d1bdca9627)
+* [Make command renaming persistant](https://github.com/ProgVal/Limnoria/commit/39dad55b6f00e370fb8fad49fb7c2e58325eb8d5)
 
 ### Internationalization related
 * [Add %v converter to format()](https://github.com/ProgVal/Limnoria/commit/8be4aaeff1fe8759427f24e80e510487c11f1642)
@@ -156,6 +174,10 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * [Add class attribute callbacks.Commands.pre_command_callbacks.](https://github.com/ProgVal/Limnoria/commit/3a5c4c3ddd9e9995c6f2501b44b1b469992b0e31) (used in [RateLimit](https://github.com/ProgVal/Supybot-plugins/blob/master/RateLimit/plugin.py))
 * [Add Python version to 'supybot --version' and @version.](https://github.com/ProgVal/Limnoria/commit/b6ea53b07a5019c7b7a770be728552995eba3318) and [a fix](https://github.com/ProgVal/Limnoria/commit/cc9f1f0a2ca60691e45acadfae87f085351397f8)
 * [Tell the users to use the list command if they use the help command without any arguments.](https://github.com/ProgVal/Limnoria/commit/2b12a33d82020f0447ccb7b5166d3916930e57a6)
+* [Add shortcuts for getopts](https://github.com/ProgVal/Limnoria/commit/54196be5093258f9b91853bb14411ec10fabe45e)
+* [Add IPv6 support to vhost binding, and bind vhost for non-IRC connections too](https://github.com/ProgVal/Limnoria/commit/108b0de0d1fe6a8ed3c9759c43c9d701e81efa70)
+* [Support for DNS SRV records](https://github.com/ProgVal/Limnoria/commit/dcb25db6e51b033c625fecea684523e223569f7b)
+* [Support for reply environments in IrcMsg](https://github.com/ProgVal/Limnoria/commit/30cc4804ebf21fdf454a8d0ae8a9beac73637951) and [two](https://github.com/ProgVal/Limnoria/commit/cab4cb505915c07d1ac1bc9aec7e5c325ef1612e) [fixes](https://github.com/ProgVal/Limnoria/commit/65aed8f7ed4454cffce3d38bdf4391219f80a63b)
 
 ### Limnoria specifics
 * [The default ident is now "limnoria" and no more "supybot"](https://github.com/ProgVal/Limnoria/commit/3e76a72e7c581ad3ec37cd8be31340c2cde958b9)
@@ -166,3 +188,4 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * [Ignore vim temporary files](https://github.com/ProgVal/Limnoria/commit/a1f093defcdbbdddf04c4e3203568dcd022b8d39)
 * [supybot-wizard: Suggest most useful plugins when the user want to add plugins en masse.](https://github.com/ProgVal/Limnoria/commit/03cc4c7ab7dbb576298f8896c603f4a937786059)
 * [Distutils instead of setuptools](https://github.com/ProgVal/Limnoria/commit/8f8e208072924c362bff717d424609d9bcdcff80) and [a fix](https://github.com/ProgVal/Limnoria/commit/0cb22ce6be5a83df3a9eb561383acd31a478f4fc)
+* Gender-neutral pronouns instead of masculine pronouns

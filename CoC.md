@@ -29,7 +29,7 @@ The most common rules should be followed in the channel:
    * Masculinity isn't for everyone!
 * Off-topic talk is mostly tolerated.
 * Please do not abuse Limnoria; query it or use #limnoria-bots.
-* Speak English. French chat is at #supybot-fr.
+* English is the main language of the channel. If you want to speak French, you might want to use #supybot-fr instead.
 * Respect everyone. Don't engage in prejudice in any way. This includes racism, sexism, homophobia, ableism, etc.
     * If you can't act appropriately, #Limnoria isn't the right place for you ([and neither is freenode!](http://freenode.net/policy.shtml#offtopic))
 

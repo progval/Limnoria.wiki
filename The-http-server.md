@@ -1,7 +1,6 @@
 # Introduction
 
-Having a HTTP server in for an IRC bot may seem to be useless.
-Yes, you are right. But it may be pretty cool.
+Having a HTTP server for an IRC bot may seem useless, but it can be pretty cool.
 
 Some plugins (WebStats, Github, and PasteUfr are the only one, as far as I know) have their own embedded HTTP server. Unfortunately, a HTTP server needs its own dedicated port, and consumes quite a bit of resources. So, if you want many of these plugins, it becomes a pain to deal with. This built-in HTTP server makes your plugins a lot smaller, as shown in [this commit](https://github.com/ProgVal/Supybot-plugins/commit/220146ea).
 

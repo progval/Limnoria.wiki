@@ -1,13 +1,12 @@
 # Introduction
 
-Having a HTTP server in an IRC may be baffling, because it seems to be useless.
-Yes, you are right, it is useless in most of the cases. But it may be cool.
+Having a HTTP server in for an IRC bot may seem to be useless.
+Yes, you are right. But it may be pretty cool.
 
-Some plugins (WebStats, Github, and PasteUfr are the only one, as far as I know) have their own embedded HTTP server. Unfortunately, a HTTP server needs a port, and consumes a few resources (CPU/memory). So, if you want many of these plugins, it becomes embarrassing.
-Last pro for this server: a plugin that use this HTTP server is really tinier, as shown in [this commit](https://github.com/ProgVal/Supybot-plugins/commit/220146ea)
+Some plugins (WebStats, Github, and PasteUfr are the only one, as far as I know) have their own embedded HTTP server. Unfortunately, a HTTP server needs its own dedicated port, and consumes quite a bit of resources. So, if you want many of these plugins, it becomes a pain to deal with. This built-in HTTP server makes your plugins a lot smaller, as shown in [this commit](https://github.com/ProgVal/Supybot-plugins/commit/220146ea).
 
-Anyway, if you are on this page, this is probably because you want to use this HTTP server, so I don't need to convince you.
-Before reading further, be sure you have a Limnoria (or any Supybot fork that merged this HTTP server).
+Anyways, if you are on this page, this is probably because you want to use this HTTP server. I don't need to convince you.
+Before reading further, be sure you have Limnoria (or any Supybot fork that merged this HTTP server).
 
 # Using the HTTP server (for Supybot users)
 
@@ -24,6 +23,7 @@ The HTTP comes with a couple of additional variables:
 At the root of the server, you will find a list of the plugins that have a Web interface, and a link to them. Each plugin has its own subdirectory(ies).
 
 You may also want to have Apache behind Supybot's HTTP server, if you want to use subdomains. Here is an example of configuration (I didn't test it with the rewrite, please notify me whether it works or not):
+
 ```apache
 <VirtualHost 0.0.0.0:80>
 	ServerName stats.yourdomain.org
@@ -62,7 +62,7 @@ Here is how to do it:
 class SupystoryServerCallback(httpserver.SupyHTTPServerCallback):
     name = 'WebStats'
 ```
-Now, you have to register the callback, because the HTTP server does not know what subdirectory it should assign to your callback. Do it with adding a `__init__` to your plugin (read Supybot's docs about it, for more informations):
+Now, you have to register the callback, because the HTTP server does not know what subdirectory it should assign to your callback. Do this by adding an `__init__` function to your plugin (read Supybot's docs for more information about it):
 ```python
 class Supystory(callbacks.Plugin):
     def __init__(self, irc):
@@ -74,7 +74,7 @@ class Supystory(callbacks.Plugin):
         callback = SupystoryServerCallback() # create an instance of the callback
         httpserver.hook('webstats', callback) # register the callback at `/webstats`
 ```
-By the way, don't forget to unhook your callback when unloading your plugin, unless what it will be impossible to reload the plugin! Append this code to the following:
+By the way, don't forget to unhook your callback when unloading your plugin. Otherwise, it will be impossible to reload the plugin! Append this code to your plugin:
 ```python
     def die(self):
         # unregister the callback
@@ -91,8 +91,8 @@ Now, you can load your plugin, and you'll see on the server a beautiful link to 
 But our plugin does not do anything for the moment. If click the link, you'll get this message:
 ```
     This is a default response of the Supybot HTTP server. If you see this
-    message, it probably means you are developping a plugin, and you have
-    neither overriden this message or defined an handler for this query.
+    message, it probably means you are developing a plugin, and you have
+    neither overridden this message or defined an handler for this query.
 ```
 That mean your browser sent a GET request, but you didn't teach your plugin how to handle it. First, we'll change this error message.
 Here is a new code for your callback:
@@ -110,7 +110,7 @@ As I said before, callbacks are pretty much like handlers. In order to handle GE
 
 You will get the handler and the URI as arguments. The handler is a [BaseHTTPRequestHandler](http://docs.python.org/library/basehttpserver.html#BaseHTTPServer.BaseHTTPRequestHandler), and the URI is a string.
 
-Here is the code of the callback... pretty much simple, as ever:
+Here is the code of the callback... pretty simple:
 ```python
 class SupystoryServerCallback(httpserver.SupyHTTPServerCallback):
     name = 'Supystory'
@@ -152,6 +152,4 @@ class SupystoryServerCallback(httpserver.SupyHTTPServerCallback):
              handler.wfile.write(response)
 ```
 
-That's all !
-
-You may not understand everything (I know I don't speak English very well); come on #limnoria at Freenode and ask for help of make suggestions!
+That's all! For more information or any suggestions, feel free to join our IRC channel: #limnoria at Freenode.

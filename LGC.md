@@ -31,7 +31,6 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * [Math: Prevent users from using factorial() in @calc](https://github.com/ProgVal/Limnoria/commit/695078edeb91e5ff1eec728fedf0e0c27b55c505)
 * [Games: Add halfop support in @roulette](https://github.com/ProgVal/Limnoria/commit/ac3724d32602146cc1026d412efbdadd8e44af9b)
 * [Google: Added supybot.plugins.Google.oneToOne](https://github.com/ProgVal/Limnoria/commit/d5f3e1844fca8f3aa71ccf818c014337adc0c913)
-* [String: Fix vulnerability in @soundex](https://github.com/ProgVal/Limnoria/commit/f6209a90c2e720d0e1d1bf78bf8c6196c50693d6)
 * [Karma: Fix @dump](https://github.com/ProgVal/Limnoria/commit/6524dfd8c966cf2ab373631920583b85a7272a30)
 * [Misc: Fix ignoring of user flooding with invalid commands in private.](https://github.com/ProgVal/Limnoria/commit/d8df5cc6506aa3de8b57a9054fa55cc94c11096a)
 * [Anonymous: Fix use of pipes.](https://github.com/ProgVal/Limnoria/commit/8701002ff93001862b7afd217592cd44943e5a1c) (+ [a fix](https://github.com/ProgVal/Limnoria/commit/bf761f52e4dab3f2f7a3d69560302319f4338613))
@@ -41,11 +40,13 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * [Unix: Remove FD leak](https://github.com/ProgVal/Limnoria/commit/bc4cfb96ddf922feaadf0c5da717c70a13ec1e3b)
 * [MessageParser: Fix crash if not all captured groups are used](https://github.com/ProgVal/Limnoria/commit/121cc1772eecc055d12cd91c1bef2c3345aa3843)
 * [Network: Support multiple 319 answers in @whois](https://github.com/ProgVal/Limnoria/commit/66d0a7acdd1eff78a40a6bfb138f1a4ee905030c)
+* [Web: Add support for charrefs.](https://github.com/ProgVal/Limnoria/commit/ba12692fb4334474098930c271d1f73714312dc1)
 
 ### Security fixes
 
 * [Web: Prevent memory bomb when calling commands with an URL to a page sending crafted requests.](https://github.com/ProgVal/Limnoria/commit/d8a4ef8421422324bede067d3964b0b7ee60079e) and [a fix](https://github.com/ProgVal/Limnoria/commit/790bda46645925a9d9d99669db63c5b0ec0c94e1)
 * [Filter: Prevent infinite loop on characters encoded on more than one byte](https://github.com/ProgVal/Limnoria/commit/0e5694e9c74a809ca74f31e735b9351c03e9336b)
+* [String: Fix vulnerability in @soundex](https://github.com/ProgVal/Limnoria/commit/f6209a90c2e720d0e1d1bf78bf8c6196c50693d6)
 
 ### Internationalization related
 * _()-ize all strings displayed on IRC (including config)
@@ -100,6 +101,13 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * [Unix: Add @shell command](https://github.com/ProgVal/Limnoria/commit/322023c0117556099864a82a1513c0c54707b482)
 * [Utilities: Add @sort command](https://github.com/ProgVal/Limnoria/commit/bfa45a6da888c66e275a7b9abc99a0a662320387) and [number support](https://github.com/ProgVal/Limnoria/commit/bfb305e2b8cec0523d2f3769b374667d5c7303ef)
 * [Filter: Improve speed of @unuid](https://github.com/ProgVal/Limnoria/commit/0888104e28da8f691dddafd3d494df613fa94a87)
+* [Unix: Added ping6 commant](https://github.com/ProgVal/Limnoria/commit/3b6ed52ca444f47cb1713160071ac3409ec4b0c8)
+* [Misc: add ability to specify custom help string when 'help' is ran without arguments](https://github.com/ProgVal/Limnoria/commit/f5bf5129a94473a88fc139778fb2839e8811b3f4)
+* [Network: add 'networks --all' option](https://github.com/ProgVal/Limnoria/commit/0c081b8a3b98edd72b11a1291f10b7ba5d1c21d3)
+* [Topic: allow specifying a commalist of topic numbers in 'remove'](https://github.com/ProgVal/Limnoria/commit/e09f2ed81505939ceea21e74da6df62b2f0036cb) and [a fix](https://github.com/ProgVal/Limnoria/commit/465fe857bc6f2c07e3a49532a1259e8e0bb8cfc7)
+* [Misc: add 'clearmores' command](https://github.com/ProgVal/Limnoria/commit/b6f798263bfc1ecee2fc6cd59f093a24233ace61)
+* Karma: Add an option to only allow nicks.
+* [QuoteGrabs: Add say command](https://github.com/ProgVal/Limnoria/commit/75288193ad893f2e7e9c9644bafc96fa35312068)
 
 
 ### Limnoria specifics
@@ -109,7 +117,7 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 
 ### Major features
 * Embedded web server (required by some plugins).
-* SASL support
+* IRCv3.1 and IRCv3.2 support, including SASL
 * [Network-specific nick](https://github.com/ProgVal/Limnoria/commit/e253fe1543a50133452648f576be25a027a9226f) and [network-specific ident and username](https://github.com/ProgVal/Limnoria/commit/9d084e2e7035b44306b5534d1ca9e818f4c72827)
 * Python 3 support (in addition to Python 2)
 * Pypy and Pypy3 support

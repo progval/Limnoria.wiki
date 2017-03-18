@@ -2,7 +2,7 @@
 
 ## Introduction
 
-### Channels
+### Channels
 
 We have three channels: #limnoria, #limnoria-bots, and #limnoria-verbose, all of which are hosted on freenode. #limnoria is the main support channel, #limnoria-bots is for bot testing, and #limnoria-verbose is for verbose announcements about the repository.
 
@@ -24,7 +24,7 @@ The most common rules should be followed in the channel:
 
 ### Chatting
 
-* Respect everyone, and don't engage in prejudice in any way. If you can't act appropriately, #Limnoria isn't the right place for you ([and neither is freenode!](http://freenode.net/policy.shtml#offtopic))
+* Respect everyone, and don't engage in prejudice in any way. If you can't act appropriately, #Limnoria isn't the right place for you ([and neither is freenode!](http://freenode.net/policies#off-topic-use))
 * Please do not abuse Limnoria; query it or use #limnoria-bots.
 * English is the main language of the channel. If you want to speak French, you might want to use #supybot-fr instead.
 * Prefer using [gender neutral pronouns](http://en.wikipedia.org/wiki/Gender-specific_and_gender-neutral_pronouns#Alternatives_to_generic_he). If you are unsure of what to refer to someone as, ask them first.

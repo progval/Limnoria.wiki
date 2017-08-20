@@ -1,4 +1,4 @@
-'''This page is not up-to-date, please see http://supybot.aperio.fr/doc/use/install.html instead.'''
+'''This page is not up-to-date, please see https://limnoria.readthedocs.io/en/latest/use/install.html instead.'''
 
 This is the "easy to follow" guide to installing supybot. The installation documentation provided with the supybot distribution ([http://supybot.git.sourceforge.net/git/gitweb.cgi?p=supybot/supybot;a=blob_plain;f=INSTALL;hb=HEAD INSTALL], [http://supybot.git.sourceforge.net/git/gitweb.cgi?p=supybot/supybot;a=blob_plain;f=docs/GETTING_STARTED;hb=HEAD GETTING_STARTED]) is really quite good already, but since people keep coming to IRC, asking a repeating pattern of questions, we thought it would be a good idea to expand it a bit to make it a little more of a "foolproof guide".
 

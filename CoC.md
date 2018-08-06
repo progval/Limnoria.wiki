@@ -40,7 +40,7 @@ The most common rules should be followed in the channel:
     * Examples of this includes: "Anybody here?" "May I ask a question?" "I have a question..."
 * Finally, [Freenode's network policy](http://freenode.net/policy.shtml) applies here too!
 
-### Bots
+### Bots
 
 * Bots are not allowed in #limnoria. If you want to test your bot or show something, do it in #limnoria-bots.
 

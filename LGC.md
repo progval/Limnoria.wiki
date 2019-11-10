@@ -2,6 +2,11 @@ LGC stands for "Limnoria Git Content", a non-exhaustive list of modifications ma
 
 As Gribble's features has been merged into Limnoria, you may also look at [this page](https://sourceforge.net/p/gribble/wiki/Gribble_Project_Git_Repository/), which lists all modifications made in Gribble (and merged into Limnoria).
 
+
+***
+This page is no longer updated
+***
+
 # Plugins modifications
 
 * Many typo fixes.
@@ -197,3 +202,5 @@ As Gribble's features has been merged into Limnoria, you may also look at [this 
 * [supybot-wizard: Suggest most useful plugins when the user want to add plugins en masse.](https://github.com/ProgVal/Limnoria/commit/03cc4c7ab7dbb576298f8896c603f4a937786059)
 * [Distutils instead of setuptools](https://github.com/ProgVal/Limnoria/commit/8f8e208072924c362bff717d424609d9bcdcff80) and [a fix](https://github.com/ProgVal/Limnoria/commit/0cb22ce6be5a83df3a9eb561383acd31a478f4fc)
 * Gender-neutral pronouns instead of masculine pronouns
+
+***

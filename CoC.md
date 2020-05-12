@@ -63,5 +63,5 @@ Please give as much information on your issue as possible.
 
 ### Channel emergencies
 
-* In case there is a troubling user or bot on the channel, you can alert the ops with the `&alert` command. It can also be called in PM. `/msg limnoria channel alert #limnoria <message about what you need help with.>`
+* In case there is a troubling user or bot on the channel, you can alert the ops with the `@alert` command. It can also be called in PM. `/msg limnoria channel alert #limnoria <message about what you need help with.>`
     * If you cannot reach any channel op (they all are away somewhere), you can ask at #freenode. They have been authorized to take action in case of an emergency (`*!*@freenode/staff/*` has the +o flag).

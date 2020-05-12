@@ -8,7 +8,7 @@ We have three channels: #limnoria, #limnoria-bots, and #limnoria-verbose, all of
 
 ### Operators
 
-The only opped user is Limnoria, the bot. Limnoria's prefixes are `@` and `;;`.
+The only opped user is Limnoria, the bot. Limnoria's prefixes are `@` and `::`.
 
 ## Rules
 

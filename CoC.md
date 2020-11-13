@@ -24,7 +24,7 @@ The most common rules should be followed in the channel:
 
 ### Chatting
 
-* Respect everyone, and don't engage in prejudice in any way. If you can't act appropriately, #Limnoria isn't the right place for you ([and neither is freenode!](http://freenode.net/policies#off-topic-use))
+* Respect everyone, and don't engage in prejudice in any way. If you can't act appropriately, #limnoria isn't the right place for you ([and neither is freenode!](http://freenode.net/policies#off-topic-use))
 * Please do not abuse Limnoria; query it or use #limnoria-bots.
 * English is the main language of the channel. If you want to speak French, you might want to use #supybot-fr instead.
 * Prefer using [gender neutral pronouns](http://en.wikipedia.org/wiki/Gender-specific_and_gender-neutral_pronouns#Alternatives_to_generic_he). If you are unsure of what to refer to someone as, ask them first.
@@ -53,7 +53,7 @@ Please give as much information on your issue as possible.
 * If something isn't working, the first place to check for information is the bot's console, which is the information that appears in the terminal window that you started the bot from.
     * The console will (almost always) provide a traceback. This information tells you not only which file the error occurred in, but what line it occurred on too.
 * Basic questions: What did you try to do? What happened instead?
-* What version of Supybot do you have?
+* What version of Limnoria do you have?
     * This can be found using the `version` command (or if your bot doesn't start, `supybot --version` in the terminal).
 * Which version of Python are you using? `version` should show it too or if it doesn't, `python --version` or `pythonX --version` should tell it to you if you know which major version of Python you are using.
 * If you must paste something that is more than two lines, please use a [pastebin](http://supybot.aperio.fr/paste/).
@@ -63,5 +63,5 @@ Please give as much information on your issue as possible.
 
 ### Channel emergencies
 
-* In case there is a troubling user or bot on the channel, you can alert the ops with the `@alert` command. It can also be called in PM. `/msg limnoria channel alert #limnoria <message about what you need help with.>`
+* In case there is a troubling user or bot on the channel, you can alert the ops with the `@alert` command. It can also be called in PM. `/msg Limnoria channel alert #limnoria <message about what you need help with.>`
     * If you cannot reach any channel op (they all are away somewhere), you can ask at #freenode. They have been authorized to take action in case of an emergency (`*!*@freenode/staff/*` has the +o flag).

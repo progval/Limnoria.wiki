@@ -24,7 +24,7 @@ The most common rules should be followed in the channel:
 
 ### Chatting
 
-* Respect everyone, and don't engage in prejudice in any way. If you can't act appropriately, #limnoria isn't the right place for you ([and neither is freenode!](http://freenode.net/policies#off-topic-use))
+* Respect everyone, and don't engage in prejudice in any way. If you can't act appropriately, #limnoria isn't the right place for you ([and neither is Libera.Chat!](https://libera.chat/policies))
 * Please do not abuse Limnoria; query it or use #limnoria-bots.
 * English is the main language of the channel. If you want to speak French, you might want to use #supybot-fr instead.
 * Prefer using [gender neutral pronouns](http://en.wikipedia.org/wiki/Gender-specific_and_gender-neutral_pronouns#Alternatives_to_generic_he). If you are unsure of what to refer to someone as, ask them first.
@@ -38,7 +38,7 @@ The most common rules should be followed in the channel:
 * Please do not ask the same question in multiple Supybot channels at the same time. Many helpers are in more than one channel and it's not fair for them or the other people seeking support.
 * Please do not ask to ask. If you have a question, just outright ask it directly.
     * Examples of this includes: "Anybody here?" "May I ask a question?" "I have a question..."
-* Finally, [Freenode's network policy](http://freenode.net/policy.shtml) applies here too!
+* Finally, [Libera.Chat's network policy](https://libera.chat/policies) applies here too!
 
 ### Bots
 

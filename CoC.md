@@ -56,7 +56,7 @@ Please give as much information on your issue as possible.
 * What version of Limnoria do you have?
     * This can be found using the `version` command (or if your bot doesn't start, `supybot --version` in the terminal).
 * Which version of Python are you using? `version` should show it too or if it doesn't, `python --version` or `pythonX --version` should tell it to you if you know which major version of Python you are using.
-* If you must paste something that is more than two lines, please use a [pastebin](http://supybot.aperio.fr/paste/).
+* If you must paste something that is more than two lines, please use a [pastebin](http://paste.awesom.eu/).
     * If you are coding something, please send the full code and not only a snippet.
         * You should also mention where the issue happens.
     * When seeking help, please provide us with the FULL traceback in a pastebin. It helps us help you.

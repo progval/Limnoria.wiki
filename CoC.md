@@ -4,7 +4,7 @@
 
 ### Channels
 
-We have three channels: #limnoria, #limnoria-bots, and #limnoria-verbose, all of which are hosted on freenode. #limnoria is the main support channel, #limnoria-bots is for bot testing, and #limnoria-verbose is for verbose announcements about the repository.
+We have three channels: #limnoria, #limnoria-bots, and #limnoria-verbose, all of which are hosted on Libera.Chat. #limnoria is the main support channel, #limnoria-bots is for bot testing, and #limnoria-verbose is for verbose announcements about the repository.
 
 ### Operators
 

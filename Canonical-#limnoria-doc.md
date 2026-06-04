@@ -1,4 +1,4 @@
-# #limnoria@Freenode's Limnoria (opped)
+# #limnoria@Libera's Limnoria (opped)
 
 # Factoids
 
